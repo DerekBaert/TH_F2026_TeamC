@@ -322,8 +322,8 @@ frame_progress = 0.22677219
 
 [node name="Test_Grass" type="Sprite2D" parent="." unique_id=404539181]
 z_index = -10
-position = Vector2(563, 340)
-scale = Vector2(5.52, 3.32)
+position = Vector2(562, 294.49997)
+scale = Vector2(6.1840005, 4.0520005)
 texture = ExtResource("10_piuf3")
 
 [node name="Tree" type="Sprite2D" parent="Test_Grass" unique_id=843726787]
@@ -335,6 +335,12 @@ texture = ExtResource("13_nskwh")
 [node name="Tree3" type="Sprite2D" parent="Test_Grass" unique_id=942879887]
 z_index = 20
 position = Vector2(-58.152172, -101.80724)
+scale = Vector2(0.33550724, 0.5855422)
+texture = ExtResource("13_nskwh")
+
+[node name="Tree4" type="Sprite2D" parent="Test_Grass" unique_id=676101869]
+z_index = 20
+position = Vector2(4.5289917, 84.63856)
 scale = Vector2(0.33550724, 0.5855422)
 texture = ExtResource("13_nskwh")
 
@@ -361,6 +367,11 @@ texture = ExtResource("15_jm88a")
 
 [node name="Garbage bag2" type="Sprite2D" parent="Test_Grass" unique_id=904819576]
 position = Vector2(-101.63043, -0.30121613)
+scale = Vector2(0.18115942, 0.30120483)
+texture = ExtResource("15_jm88a")
+
+[node name="Garbage bag3" type="Sprite2D" parent="Test_Grass" unique_id=365466228]
+position = Vector2(104.16667, -93.674706)
 scale = Vector2(0.18115942, 0.30120483)
 texture = ExtResource("15_jm88a")
 
