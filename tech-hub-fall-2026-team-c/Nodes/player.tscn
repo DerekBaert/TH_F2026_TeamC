@@ -1,15 +1,18 @@
 [gd_scene format=3 uid="uid://cse1b67xx7w6o"]
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_qlfej"]
-[ext_resource type="Texture2D" uid="uid://upyhdc4rfvb2" path="res://sprites/wizard.jpg" id="2_pie2b"]
 [ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="2_sfp35"]
+[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://icon.svg" id="3_sfp35"]
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_pie2b")
+"texture": ExtResource("3_sfp35")
+}, {
+"duration": 1.0,
+"texture": null
 }],
 "loop": 1,
 "name": &"Idle",
@@ -36,6 +39,8 @@ scale = Vector2(0.99999994, 0.99999994)
 script = ExtResource("2_sfp35")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2131376458]
+position = Vector2(15.000015, 9.999937)
+scale = Vector2(5.390625, 8.203124)
 sprite_frames = SubResource("SpriteFrames_6kg2q")
 animation = &"Idle"
 
