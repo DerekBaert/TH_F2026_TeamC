@@ -8,7 +8,6 @@ var player
 func _ready() -> void:
 	player = NodeRefs.player_ref
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	move = player.position - position
