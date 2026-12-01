@@ -4,6 +4,7 @@ extends CharacterBody2D
 
 func _ready():
 	speed = 500
+	NodeRefs.player_ref = self
 
 func get_input():
 	var input_direction = Input.get_vector("left", "right", "up", "down")
