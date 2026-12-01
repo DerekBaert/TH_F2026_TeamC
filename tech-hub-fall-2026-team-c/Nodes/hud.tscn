@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cb2dcdube0y0b"]
+
+[ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="1_50iqg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_64ctp"]
+bg_color = Color(0.2697816, 0.2780638, 0.26842958, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8sq4i"]
+bg_color = Color(0, 0.5943981, 0.14066225, 1)
+
+[node name="HUD" type="CanvasLayer" unique_id=986730478]
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1396589726]
+offset_left = 21.0
+offset_top = 15.0
+offset_right = 415.0
+offset_bottom = 72.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/background = SubResource("StyleBoxFlat_64ctp")
+theme_override_styles/fill = SubResource("StyleBoxFlat_8sq4i")
+script = ExtResource("1_50iqg")

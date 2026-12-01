@@ -9,6 +9,7 @@ signal player_died
 func _ready() -> void:
 	current_health = max_health
 	health_changed.emit(current_health, max_health)
+	NodeRefs.health_ref = self
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
