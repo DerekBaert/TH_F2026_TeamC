@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cse1b67xx7w6o"]
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_qlfej"]
-[ext_resource type="Texture2D" uid="uid://upyhdc4rfvb2" path="res://sprites/wizard.jpg" id="2_pie2b"]
 [ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="2_sfp35"]
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
 
@@ -9,7 +8,7 @@
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_pie2b")
+"texture": null
 }],
 "loop": 1,
 "name": &"Idle",
