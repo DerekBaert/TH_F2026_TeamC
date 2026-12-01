@@ -2,16 +2,117 @@
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_qlfej"]
 [ext_resource type="PackedScene" uid="uid://bpveclcvnrf6l" path="res://Nodes/health.tscn" id="2_pie2b"]
+[ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://sprites/dally front moving sprite sheet.png" id="3_sfp35"]
+[ext_resource type="Texture2D" uid="uid://bpl8jbx3rxs77" path="res://sprites/dally left moving sprite sheet.png" id="4_0bouj"]
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
+[ext_resource type="Texture2D" uid="uid://bmcgmug6ukqkh" path="res://sprites/dally right moving sprite sheet.png" id="5_2hphp"]
+[ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://sprites/dally behind moving sprite sheet.png" id="6_e3gfx"]
+[ext_resource type="Script" uid="uid://p2dhav5ukg04" path="res://Oliver_Progress/Dally_Sprites.gd" id="7_x5p36"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmu34"]
+atlas = ExtResource("3_sfp35")
+region = Rect2(0, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bouj"]
+atlas = ExtResource("3_sfp35")
+region = Rect2(250, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2hphp"]
+atlas = ExtResource("3_sfp35")
+region = Rect2(500, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3gfx"]
+atlas = ExtResource("4_0bouj")
+region = Rect2(0, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x5p36"]
+atlas = ExtResource("4_0bouj")
+region = Rect2(250, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5gn8"]
+atlas = ExtResource("4_0bouj")
+region = Rect2(500, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6nrtn"]
+atlas = ExtResource("5_2hphp")
+region = Rect2(0, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjyf3"]
+atlas = ExtResource("5_2hphp")
+region = Rect2(250, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8euyb"]
+atlas = ExtResource("5_2hphp")
+region = Rect2(500, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axrd7"]
+atlas = ExtResource("6_e3gfx")
+region = Rect2(0, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wha1n"]
+atlas = ExtResource("6_e3gfx")
+region = Rect2(250, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewvgn"]
+atlas = ExtResource("6_e3gfx")
+region = Rect2(500, 0, 250, 250)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": null
+"texture": SubResource("AtlasTexture_wmu34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0bouj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2hphp")
 }],
 "loop": 1,
-"name": &"Idle",
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3gfx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x5p36")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5gn8")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6nrtn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hjyf3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8euyb")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axrd7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wha1n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewvgn")
+}],
+"loop": 1,
+"name": &"up",
 "speed": 5.0
 }]
 
@@ -33,8 +134,10 @@ speed = null
 [node name="Health" parent="." unique_id=1646302006 instance=ExtResource("2_pie2b")]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2131376458]
+scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_6kg2q")
-animation = &"Idle"
+animation = &"down"
+script = ExtResource("7_x5p36")
 
 [node name="Sprite2D" type="CollisionShape2D" parent="." unique_id=1000380714]
 position = Vector2(10.000008, 5.000004)

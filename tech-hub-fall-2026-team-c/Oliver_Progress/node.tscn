@@ -1,157 +1,13 @@
 [gd_scene format=3 uid="uid://byqysfeibq2d"]
 
 [ext_resource type="Script" uid="uid://dvrmnfwin3mjq" path="res://Oliver_Progress/node.gd" id="1_e2u21"]
-[ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_j2q8x"]
+[ext_resource type="PackedScene" uid="uid://cse1b67xx7w6o" path="res://Nodes/player.tscn" id="2_xnkyf"]
 [ext_resource type="Script" uid="uid://buxuion076xgn" path="res://Oliver_Progress/projectile.gd" id="3_112p8"]
-[ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://sprites/dally front moving sprite sheet.png" id="3_bftg4"]
-[ext_resource type="PackedScene" uid="uid://bpveclcvnrf6l" path="res://Nodes/health.tscn" id="3_ue2jj"]
-[ext_resource type="Texture2D" uid="uid://bpl8jbx3rxs77" path="res://sprites/dally left moving sprite sheet.png" id="4_2onng"]
-[ext_resource type="Texture2D" uid="uid://bmcgmug6ukqkh" path="res://sprites/dally right moving sprite sheet.png" id="5_piuf3"]
-[ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://sprites/dally behind moving sprite sheet.png" id="6_xnkyf"]
-[ext_resource type="Script" uid="uid://p2dhav5ukg04" path="res://Oliver_Progress/Dally_Sprites.gd" id="7_2onng"]
 [ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="9_2onng"]
 [ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="9_xnkyf"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="10_piuf3"]
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="11_m8tqy"]
 [ext_resource type="PackedScene" uid="uid://bovkgj6kyvm7w" path="res://Nodes/damage_test.tscn" id="13_nskwh"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_uiqpj"]
-size = Vector2(73.00009, 173.00021)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_m8tqy"]
-atlas = ExtResource("3_bftg4")
-region = Rect2(0, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_nskwh"]
-atlas = ExtResource("3_bftg4")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ue2jj"]
-atlas = ExtResource("3_bftg4")
-region = Rect2(500, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_6hjxk"]
-atlas = ExtResource("3_bftg4")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_cu34s"]
-atlas = ExtResource("4_2onng")
-region = Rect2(0, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jm88a"]
-atlas = ExtResource("4_2onng")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_65yk7"]
-atlas = ExtResource("4_2onng")
-region = Rect2(500, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_dklub"]
-atlas = ExtResource("4_2onng")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_pr241"]
-atlas = ExtResource("5_piuf3")
-region = Rect2(0, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0uaqc"]
-atlas = ExtResource("5_piuf3")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_5cf2x"]
-atlas = ExtResource("5_piuf3")
-region = Rect2(500, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_4fdyo"]
-atlas = ExtResource("5_piuf3")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_64f4c"]
-atlas = ExtResource("6_xnkyf")
-region = Rect2(0, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_wv7yp"]
-atlas = ExtResource("6_xnkyf")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_3hucu"]
-atlas = ExtResource("6_xnkyf")
-region = Rect2(500, 0, 250, 250)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_yo5vf"]
-atlas = ExtResource("6_xnkyf")
-region = Rect2(250, 0, 250, 250)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_uiqpj"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_m8tqy")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_nskwh")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ue2jj")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_6hjxk")
-}],
-"loop": 1,
-"name": &"down",
-"speed": 6.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cu34s")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jm88a")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_65yk7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dklub")
-}],
-"loop": 1,
-"name": &"left",
-"speed": 6.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_pr241")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_0uaqc")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_5cf2x")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_4fdyo")
-}],
-"loop": 1,
-"name": &"right",
-"speed": 6.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_64f4c")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_wv7yp")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_3hucu")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_yo5vf")
-}],
-"loop": 1,
-"name": &"up",
-"speed": 6.0
-}]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
 radius = 34.915726
@@ -270,33 +126,7 @@ animations = [{
 [node name="Node" type="Node" unique_id=1539186432]
 script = ExtResource("1_e2u21")
 
-[node name="Player" type="CharacterBody2D" parent="." unique_id=992995748]
-position = Vector2(547, 341)
-scale = Vector2(1.9687501, 1.981493)
-script = ExtResource("1_j2q8x")
-metadata/_edit_group_ = true
-
-[node name="Health" parent="Player" unique_id=1646302006 instance=ExtResource("3_ue2jj")]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1090534164]
-position = Vector2(0.2539673, -2.7756653)
-scale = Vector2(0.50793564, 0.50466913)
-shape = SubResource("RectangleShape2D_uiqpj")
-
-[node name="Dally Sprites" type="AnimatedSprite2D" parent="Player" unique_id=643764736]
-position = Vector2(0, 0.25234985)
-scale = Vector2(0.46031725, 0.4534144)
-sprite_frames = SubResource("SpriteFrames_uiqpj")
-animation = &"right"
-script = ExtResource("7_2onng")
-
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=981974424]
-scale = Vector2(2.539682, 0.47842702)
-zoom = Vector2(0.7, 0.7)
-process_callback = 0
-position_smoothing_enabled = true
-position_smoothing_speed = 8.0
-rotation_smoothing_enabled = true
+[node name="Player" parent="." unique_id=1525216172 instance=ExtResource("2_xnkyf")]
 
 [node name="Projectile" type="CharacterBody2D" parent="." unique_id=1044669919]
 position = Vector2(-88.00001, -1.0000153)
@@ -322,7 +152,7 @@ frame_progress = 0.22677219
 
 [node name="Grass" type="Sprite2D" parent="." unique_id=404539181]
 z_index = -10
-position = Vector2(548.00006, 384.00003)
+position = Vector2(566.00006, 382)
 scale = Vector2(6.372, 4.4079995)
 texture = ExtResource("10_piuf3")
 
