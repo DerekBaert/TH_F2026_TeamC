@@ -21,7 +21,7 @@ func _physics_process(_delta):
 		# elif _animated_sprite == ice:
 		# _animated_sprite.play("ice_throw")
 		# else:
-		# _animated_sprite.play("elec_throw")
+		# pass
 		position = offscreen
 	if (current_mouse_pos - position).length() < 10 and animation_played == false: # collision check for mouse
 		fireball_animation()

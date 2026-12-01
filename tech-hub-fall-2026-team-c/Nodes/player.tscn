@@ -2,7 +2,11 @@
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_qlfej"]
 [ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="2_sfp35"]
+<<<<<<< HEAD
 [ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://sprites/dally front moving sprite sheet.png" id="3_sfp35"]
+=======
+[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://icon.svg" id="3_sfp35"]
+>>>>>>> 6fa90c848250aeba786e3855f2e0664af206af99
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hv3sw"]
@@ -21,6 +25,7 @@ region = Rect2(500, 0, 250, 250)
 animations = [{
 "frames": [{
 "duration": 1.0,
+<<<<<<< HEAD
 "texture": SubResource("AtlasTexture_hv3sw")
 }, {
 "duration": 1.0,
@@ -28,6 +33,12 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wmu34")
+=======
+"texture": ExtResource("3_sfp35")
+}, {
+"duration": 1.0,
+"texture": null
+>>>>>>> 6fa90c848250aeba786e3855f2e0664af206af99
 }],
 "loop": 1,
 "name": &"idle",
@@ -53,6 +64,8 @@ scale = Vector2(0.99999994, 0.99999994)
 script = ExtResource("2_sfp35")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2131376458]
+position = Vector2(15.000015, 9.999937)
+scale = Vector2(5.390625, 8.203124)
 sprite_frames = SubResource("SpriteFrames_6kg2q")
 animation = &"idle"
 

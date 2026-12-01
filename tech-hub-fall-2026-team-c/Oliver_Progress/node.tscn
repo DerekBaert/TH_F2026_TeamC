@@ -12,6 +12,10 @@
 [ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="9_xnkyf"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="10_piuf3"]
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="11_m8tqy"]
+[ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://pixil-frame-0 (2).png" id="13_nskwh"]
+[ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://pixil-frame-0 (4).png" id="14_cu34s"]
+[ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://pixil-frame-0 (5).png" id="15_jm88a"]
+[ext_resource type="Texture2D" uid="uid://pvxtg22eits1" path="res://pixil-frame-0 (11).png" id="16_65yk7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uiqpj"]
 size = Vector2(73.00009, 173.00021)
@@ -288,9 +292,11 @@ script = ExtResource("7_2onng")
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=981974424]
 scale = Vector2(2.539682, 0.47842702)
+zoom = Vector2(0.9, 0.9)
 process_callback = 0
 position_smoothing_enabled = true
 position_smoothing_speed = 8.0
+rotation_smoothing_enabled = true
 
 [node name="Projectile" type="CharacterBody2D" parent="." unique_id=1044669919]
 position = Vector2(-88.00001, -1.0000153)
@@ -314,8 +320,34 @@ sprite_frames = SubResource("SpriteFrames_wjaq8")
 animation = &"fire_throw"
 frame_progress = 0.22677219
 
-[node name="Grass" type="Sprite2D" parent="." unique_id=404539181]
+[node name="Test_Grass" type="Sprite2D" parent="." unique_id=404539181]
 z_index = -10
-position = Vector2(548.00006, 384.00003)
-scale = Vector2(6.372, 4.4079995)
+position = Vector2(563, 340)
+scale = Vector2(5.52, 3.32)
 texture = ExtResource("10_piuf3")
+
+[node name="Tree" type="Sprite2D" parent="Test_Grass" unique_id=843726787]
+z_index = 20
+position = Vector2(-62.681164, 56.927727)
+scale = Vector2(0.33550724, 0.5855422)
+texture = ExtResource("13_nskwh")
+
+[node name="Rock" type="Sprite2D" parent="Test_Grass" unique_id=1207882638]
+position = Vector2(80.61595, -71.38554)
+scale = Vector2(0.20869562, 0.30923688)
+texture = ExtResource("14_cu34s")
+
+[node name="Garbage bag" type="Sprite2D" parent="Test_Grass" unique_id=1219732567]
+position = Vector2(82.065216, 58.734932)
+scale = Vector2(0.18115942, 0.30120483)
+texture = ExtResource("15_jm88a")
+
+[node name="Path" type="Sprite2D" parent="Test_Grass" unique_id=367031047]
+position = Vector2(-71.55797, -37.650604)
+scale = Vector2(0.61811596, 0.6786145)
+texture = ExtResource("16_65yk7")
+
+[node name="Path2" type="Sprite2D" parent="Test_Grass" unique_id=306888131]
+position = Vector2(63.043472, -37.349396)
+scale = Vector2(0.6398551, 0.597741)
+texture = ExtResource("16_65yk7")
