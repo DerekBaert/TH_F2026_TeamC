@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bpveclcvnrf6l"]
+
+[ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="1_am2ym"]
+
+[node name="Health" type="Node2D" unique_id=1646302006]
+scale = Vector2(0.99999994, 0.99999994)
+script = ExtResource("1_am2ym")
