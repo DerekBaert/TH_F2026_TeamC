@@ -162,6 +162,12 @@ motion_mirroring = Vector2(1250, 1250)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=630823584]
 z_index = -10
-position = Vector2(111, 312)
+position = Vector2(-1023, 145.00002)
+scale = Vector2(5, 5)
+texture = ExtResource("8_ks80x")
+
+[node name="Sprite2D_fix" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1595455212]
+z_index = -10
+position = Vector2(1477, 145.00002)
 scale = Vector2(5, 5)
 texture = ExtResource("8_ks80x")
