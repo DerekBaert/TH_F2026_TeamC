@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="9_xnkyf"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="10_piuf3"]
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="11_m8tqy"]
+[ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://Scripts/pixil-frame-0 (2).png" id="13_nskwh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_uiqpj"]
 size = Vector2(73.00009, 173.00021)
@@ -321,3 +322,9 @@ z_index = -10
 position = Vector2(531, 328.99997)
 scale = Vector2(5.52, 3.32)
 texture = ExtResource("10_piuf3")
+
+[node name="PixilFrame0(2)" type="Sprite2D" parent="." unique_id=843726787]
+z_index = 20
+position = Vector2(185, 518)
+scale = Vector2(1.852, 1.944)
+texture = ExtResource("13_nskwh")
