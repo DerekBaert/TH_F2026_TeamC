@@ -138,5 +138,6 @@ position = Vector2(10.000008, 5.000004)
 shape = SubResource("CapsuleShape2D_sh265")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=991416238]
+process_callback = 0
 position_smoothing_enabled = true
 position_smoothing_speed = 7.0
