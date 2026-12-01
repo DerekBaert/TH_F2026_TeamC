@@ -2,22 +2,41 @@
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_qlfej"]
 [ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="2_sfp35"]
+[ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://sprites/dally front moving sprite sheet.png" id="3_sfp35"]
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hv3sw"]
+atlas = ExtResource("3_sfp35")
+region = Rect2(0, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r4ynj"]
+atlas = ExtResource("3_sfp35")
+region = Rect2(250, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmu34"]
+atlas = ExtResource("3_sfp35")
+region = Rect2(500, 0, 250, 250)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": null
+"texture": SubResource("AtlasTexture_hv3sw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r4ynj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmu34")
 }],
 "loop": 1,
-"name": &"Idle",
+"name": &"idle",
 "speed": 5.0
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sh265"]
-radius = 344.99997
-height = 1059.9999
+radius = 39.999996
+height = 199.99998
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sfp35"]
 bg_color = Color(0.2697816, 0.2780638, 0.26842958, 1)
@@ -28,7 +47,6 @@ bg_color = Color(0, 0.5943981, 0.14066225, 1)
 [node name="Player" type="CharacterBody2D" unique_id=1525216172]
 scale = Vector2(0.2, 0.2)
 script = ExtResource("1_qlfej")
-speed = null
 
 [node name="Health" type="Node2D" parent="." unique_id=233515810]
 scale = Vector2(0.99999994, 0.99999994)
@@ -36,10 +54,9 @@ script = ExtResource("2_sfp35")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2131376458]
 sprite_frames = SubResource("SpriteFrames_6kg2q")
-animation = &"Idle"
+animation = &"idle"
 
 [node name="Sprite2D" type="CollisionShape2D" parent="." unique_id=1000380714]
-position = Vector2(10.000008, 5.000004)
 shape = SubResource("CapsuleShape2D_sh265")
 
 [node name="ProgressBar" type="ProgressBar" parent="." unique_id=539729811]
