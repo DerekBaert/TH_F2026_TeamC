@@ -2,22 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Oliver_Progress/oliver_player_movement.gd" id="1_qlfej"]
 [ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="2_sfp35"]
-[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://icon.svg" id="3_sfp35"]
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("3_sfp35")
-}, {
-"duration": 1.0,
-"texture": null
-}],
-"loop": 1,
-"name": &"Idle",
-"speed": 5.0
-}]
+animations = []
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sh265"]
 radius = 344.99997
@@ -42,7 +30,7 @@ script = ExtResource("2_sfp35")
 position = Vector2(15.000015, 9.999937)
 scale = Vector2(5.390625, 8.203124)
 sprite_frames = SubResource("SpriteFrames_6kg2q")
-animation = &"Idle"
+animation = &""
 
 [node name="Sprite2D" type="CollisionShape2D" parent="." unique_id=1000380714]
 position = Vector2(10.000008, 5.000004)
