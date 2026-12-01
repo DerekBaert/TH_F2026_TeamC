@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="9_xnkyf"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="10_piuf3"]
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="11_m8tqy"]
-[ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://Scripts/pixil-frame-0 (2).png" id="13_nskwh"]
+[ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://pixil-frame-0 (2).png" id="13_nskwh"]
 [ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://pixil-frame-0 (4).png" id="14_cu34s"]
 [ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://pixil-frame-0 (5).png" id="15_jm88a"]
 [ext_resource type="Texture2D" uid="uid://pvxtg22eits1" path="res://pixil-frame-0 (11).png" id="16_65yk7"]
@@ -343,6 +343,11 @@ scale = Vector2(0.18115942, 0.30120483)
 texture = ExtResource("15_jm88a")
 
 [node name="Path" type="Sprite2D" parent="Test_Grass" unique_id=367031047]
-position = Vector2(-77.898544, -30.421692)
-scale = Vector2(0.46666667, 0.5626506)
+position = Vector2(-71.55797, -37.650604)
+scale = Vector2(0.61811596, 0.6786145)
+texture = ExtResource("16_65yk7")
+
+[node name="Path2" type="Sprite2D" parent="Test_Grass" unique_id=306888131]
+position = Vector2(63.043472, -37.349396)
+scale = Vector2(0.6398551, 0.597741)
 texture = ExtResource("16_65yk7")
