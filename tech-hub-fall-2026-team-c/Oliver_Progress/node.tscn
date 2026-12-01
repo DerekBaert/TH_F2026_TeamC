@@ -314,8 +314,8 @@ sprite_frames = SubResource("SpriteFrames_wjaq8")
 animation = &"fire_throw"
 frame_progress = 0.22677219
 
-[node name="Grass" type="Sprite2D" parent="." unique_id=404539181]
+[node name="Test_Grass" type="Sprite2D" parent="." unique_id=404539181]
 z_index = -10
-position = Vector2(548.00006, 384.00003)
-scale = Vector2(6.372, 4.4079995)
+position = Vector2(531, 328.99997)
+scale = Vector2(5.52, 3.32)
 texture = ExtResource("10_piuf3")
