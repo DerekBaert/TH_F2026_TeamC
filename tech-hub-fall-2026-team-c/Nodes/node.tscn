@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="6_wn11k"]
 [ext_resource type="PackedScene" uid="uid://bovkgj6kyvm7w" path="res://Nodes/damage_test.tscn" id="7_lq46y"]
+[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
 radius = 34.915726
@@ -152,5 +153,15 @@ frame_progress = 0.22677219
 [node name="Damage_test" parent="." unique_id=543012519 instance=ExtResource("7_lq46y")]
 position = Vector2(275, 501)
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1078433451]
-scroll_offset = Vector2(419, 276)
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=355510800]
+offset = Vector2(500, 0)
+transform = Transform2D(1, 0, 0, 1, 500, 0)
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=146182515]
+motion_mirroring = Vector2(1250, 1250)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=630823584]
+z_index = -10
+position = Vector2(111, 312)
+scale = Vector2(5, 5)
+texture = ExtResource("8_ks80x")
