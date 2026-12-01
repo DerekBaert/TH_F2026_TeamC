@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://bpveclcvnrf6l" path="res://Nodes/health.tscn" id="2_pie2b"]
 [ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://sprites/dally front moving sprite sheet.png" id="3_sfp35"]
 [ext_resource type="Texture2D" uid="uid://bpl8jbx3rxs77" path="res://sprites/dally left moving sprite sheet.png" id="4_0bouj"]
-[ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="4_sfp35"]
 [ext_resource type="Texture2D" uid="uid://bmcgmug6ukqkh" path="res://sprites/dally right moving sprite sheet.png" id="5_2hphp"]
 [ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://sprites/dally behind moving sprite sheet.png" id="6_e3gfx"]
 [ext_resource type="Script" uid="uid://p2dhav5ukg04" path="res://Oliver_Progress/Dally_Sprites.gd" id="7_x5p36"]
@@ -120,12 +119,6 @@ animations = [{
 radius = 344.99997
 height = 1059.9999
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sfp35"]
-bg_color = Color(0.2697816, 0.2780638, 0.26842958, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hv3sw"]
-bg_color = Color(0, 0.5943981, 0.14066225, 1)
-
 [node name="Player" type="CharacterBody2D" unique_id=1525216172]
 scale = Vector2(0.2, 0.2)
 script = ExtResource("1_qlfej")
@@ -143,16 +136,6 @@ script = ExtResource("7_x5p36")
 position = Vector2(10.000008, 5.000004)
 shape = SubResource("CapsuleShape2D_sh265")
 
-[node name="ProgressBar" type="ProgressBar" parent="." unique_id=539729811]
-offset_left = -2665.0
-offset_top = -1465.0
-offset_right = -1540.0001
-offset_bottom = -1285.0
-theme_override_font_sizes/font_size = 64
-theme_override_styles/background = SubResource("StyleBoxFlat_sfp35")
-theme_override_styles/fill = SubResource("StyleBoxFlat_hv3sw")
-script = ExtResource("4_sfp35")
-
 [node name="Camera2D" type="Camera2D" parent="." unique_id=991416238]
-
-[connection signal="health_changed" from="Health" to="ProgressBar" method="_on_health_health_changed"]
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
