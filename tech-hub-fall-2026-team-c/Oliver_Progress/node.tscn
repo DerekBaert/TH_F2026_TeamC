@@ -265,7 +265,7 @@ animations = [{
 "speed": 1.0
 }]
 
-[node name="Node" type="Node" unique_id=1539186432]
+[node name="Main" type="Node" unique_id=1539186432]
 script = ExtResource("1_e2u21")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=992995748]
