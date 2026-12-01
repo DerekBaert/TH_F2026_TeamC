@@ -14,47 +14,47 @@
 radius = 34.915726
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_54lbs"]
-atlas = ExtResource("9_xnkyf")
+atlas = ExtResource("4_xivsx")
 region = Rect2(0, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_puvie"]
-atlas = ExtResource("9_xnkyf")
+atlas = ExtResource("4_xivsx")
 region = Rect2(250, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o6n7m"]
-atlas = ExtResource("9_xnkyf")
+atlas = ExtResource("4_xivsx")
 region = Rect2(500, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_piuf3"]
-atlas = ExtResource("9_2onng")
+atlas = ExtResource("5_5lbek")
 region = Rect2(0, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xnkyf"]
-atlas = ExtResource("9_2onng")
+atlas = ExtResource("5_5lbek")
 region = Rect2(250, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bi7h6"]
-atlas = ExtResource("9_2onng")
+atlas = ExtResource("5_5lbek")
 region = Rect2(500, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_n2mt3"]
-atlas = ExtResource("9_2onng")
+atlas = ExtResource("5_5lbek")
 region = Rect2(0, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_clmyw"]
-atlas = ExtResource("11_m8tqy")
+atlas = ExtResource("6_wn11k")
 region = Rect2(0, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_f1f7i"]
-atlas = ExtResource("11_m8tqy")
+atlas = ExtResource("6_wn11k")
 region = Rect2(250, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cqqq8"]
-atlas = ExtResource("11_m8tqy")
+atlas = ExtResource("6_wn11k")
 region = Rect2(500, 0, 250, 250)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_srv2h"]
-atlas = ExtResource("11_m8tqy")
+atlas = ExtResource("6_wn11k")
 region = Rect2(0, 0, 250, 250)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wjaq8"]
@@ -127,14 +127,14 @@ animations = [{
 [node name="Node" type="Node2D" unique_id=555033140]
 script = ExtResource("1_e2u21")
 
-[node name="Player" parent="." unique_id=1525216172 instance=ExtResource("2_xnkyf")]
+[node name="Player" parent="." unique_id=1525216172 instance=ExtResource("2_ks80x")]
 
 [node name="Projectile" type="CharacterBody2D" parent="." unique_id=1044669919]
 position = Vector2(-88.00001, -1.0000153)
 scale = Vector2(5, 0.948)
 collision_layer = 2
 collision_mask = 2
-script = ExtResource("3_112p8")
+script = ExtResource("3_juma8")
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Projectile" unique_id=1352630562]
@@ -151,13 +151,7 @@ sprite_frames = SubResource("SpriteFrames_wjaq8")
 animation = &"fire_throw"
 frame_progress = 0.22677219
 
-[node name="Grass" type="Sprite2D" parent="." unique_id=404539181]
-z_index = -10
-position = Vector2(566.00006, 382)
-scale = Vector2(6.372, 4.4079995)
-texture = ExtResource("10_piuf3")
-
-[node name="Damage_test" parent="." unique_id=543012519 instance=ExtResource("13_nskwh")]
+[node name="Damage_test" parent="." unique_id=543012519 instance=ExtResource("7_lq46y")]
 position = Vector2(275, 501)
 
 [node name="HUD" parent="." unique_id=1108811416 instance=ExtResource("9_piuf3")]
