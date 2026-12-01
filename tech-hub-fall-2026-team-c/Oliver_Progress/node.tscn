@@ -266,7 +266,7 @@ animations = [{
 "speed": 1.0
 }]
 
-[node name="Node" type="Node" unique_id=1539186432]
+[node name="Main" type="Node" unique_id=1539186432]
 script = ExtResource("1_e2u21")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=992995748]
@@ -323,8 +323,8 @@ position = Vector2(531, 328.99997)
 scale = Vector2(5.52, 3.32)
 texture = ExtResource("10_piuf3")
 
-[node name="PixilFrame0(2)" type="Sprite2D" parent="." unique_id=843726787]
+[node name="Test_tree" type="Sprite2D" parent="Test_Grass" unique_id=843726787]
 z_index = 20
-position = Vector2(185, 518)
-scale = Vector2(1.852, 1.944)
+position = Vector2(-62.681164, 56.927727)
+scale = Vector2(0.33550724, 0.5855422)
 texture = ExtResource("13_nskwh")
