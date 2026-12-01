@@ -151,3 +151,6 @@ frame_progress = 0.22677219
 
 [node name="Damage_test" parent="." unique_id=543012519 instance=ExtResource("7_lq46y")]
 position = Vector2(275, 501)
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1078433451]
+scroll_offset = Vector2(419, 276)
