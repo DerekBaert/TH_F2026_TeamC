@@ -2,12 +2,14 @@
 
 [ext_resource type="Script" uid="uid://dvrmnfwin3mjq" path="res://Scripts/node.gd" id="1_qbx8x"]
 [ext_resource type="PackedScene" uid="uid://cse1b67xx7w6o" path="res://Nodes/player.tscn" id="2_ks80x"]
+[ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="2_xivsx"]
 [ext_resource type="Script" uid="uid://buxuion076xgn" path="res://Scripts/projectile.gd" id="3_juma8"]
 [ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="4_xivsx"]
 [ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="6_wn11k"]
 [ext_resource type="PackedScene" uid="uid://bovkgj6kyvm7w" path="res://Nodes/damage_test.tscn" id="7_lq46y"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
+[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://sprites/icon.svg" id="9_juma8"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
 radius = 34.915726
@@ -123,6 +125,12 @@ animations = [{
 "speed": 1.0
 }]
 
+[sub_resource type="Curve2D" id="Curve2D_6kg2q"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1300.045, 776.592, 0, 0, 0, 0, -101.02253, 779.31104, 0, 0, 0, 0, -100.02816, -7.404686, 0, 0, 0, 0, 1301.0394, -11.030098, 0, 0, 0, 0, 1300.045, 776.592)
+}
+point_count = 5
+
 [node name="Node" type="Node" unique_id=1539186432]
 script = ExtResource("1_qbx8x")
 
@@ -171,3 +179,19 @@ z_index = -10
 position = Vector2(1477, 145.00002)
 scale = Vector2(5, 5)
 texture = ExtResource("8_ks80x")
+
+[node name="Path2D" type="Path2D" parent="." unique_id=857534792]
+position = Vector2(-3.4055102, -81.83026)
+scale = Vector2(1.0056617, 1.1033211)
+curve = SubResource("Curve2D_6kg2q")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1751216423]
+position = Vector2(827.8048, -9.8055525)
+rotation = -0.0025876004
+progress = 3115.6272
+rotates = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Path2D/PathFollow2D" unique_id=888758022]
+texture = ExtResource("9_juma8")
+
+[node name="HUD" parent="." unique_id=986730478 instance=ExtResource("2_xivsx")]
