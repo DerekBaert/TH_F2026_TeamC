@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://bovkgj6kyvm7w" path="res://Nodes/damage_test.tscn" id="7_lq46y"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
+[ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_timer.gd" id="10_xivsx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
 radius = 34.915726
@@ -194,4 +195,5 @@ rotates = false
 
 [node name="HUD" parent="." unique_id=986730478 instance=ExtResource("9_juma8")]
 
-[node name="Timer" type="Timer" parent="." unique_id=951808269]
+[node name="enemy_timer" type="Timer" parent="." unique_id=951808269]
+script = ExtResource("10_xivsx")
