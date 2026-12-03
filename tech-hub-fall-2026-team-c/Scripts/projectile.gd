@@ -16,12 +16,7 @@ func _physics_process(_delta):
 		velocity = ((get_global_mouse_position()) - $"../Player".position).normalized() * speed
 		current_mouse_pos = (get_global_mouse_position())
 	if projectile_shot == false:
-		# if _animated_sprite == fire:
 		_animated_sprite.play("fire_throw")
-		# elif _animated_sprite == ice:
-		# _animated_sprite.play("ice_throw")
-		# else:
-		# pass
 		position = offscreen
 	if (current_mouse_pos - position).length() < 10 and animation_played == false: # collision check for mouse
 		fireball_animation()
