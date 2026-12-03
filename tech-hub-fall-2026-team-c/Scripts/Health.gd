@@ -20,6 +20,7 @@ func take_damage(damage):
 	current_health -= damage
 	if(current_health < 1):
 		print("die")
+		health_changed.emit(current_health, max_health)
 		player_died.emit
 	else:
 		print(current_health)
