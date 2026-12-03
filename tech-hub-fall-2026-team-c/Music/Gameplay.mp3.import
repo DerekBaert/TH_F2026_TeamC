@@ -1,3 +1,19 @@
 [remap]
 
-importer="keep"
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://tb7hxdlbocjb"
+path="res://.godot/imported/Gameplay.mp3-1dfead5e9b77a2f799a2604b675325da.mp3str"
+
+[deps]
+
+source_file="res://Music/Gameplay.mp3"
+dest_files=["res://.godot/imported/Gameplay.mp3-1dfead5e9b77a2f799a2604b675325da.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
