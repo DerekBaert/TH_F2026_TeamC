@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c4wabfn0xjmuc"
-path="res://.godot/imported/revamped fire attack sprite sheet.png-4ff5517830483163bf80606a5af1a65a.ctex"
+path="res://.godot/imported/revamped fire attack sprite sheet.png-23729ec7429a61f9491f03a0ed9f51c7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/revamped fire attack sprite sheet.png"
-dest_files=["res://.godot/imported/revamped fire attack sprite sheet.png-4ff5517830483163bf80606a5af1a65a.ctex"]
+source_file="res://Sprites/revamped fire attack sprite sheet.png"
+dest_files=["res://.godot/imported/revamped fire attack sprite sheet.png-23729ec7429a61f9491f03a0ed9f51c7.ctex"]
 
 [params]
 

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bpjnttmbm7632"]
 
 [ext_resource type="Texture2D" uid="uid://v3nn465acs51" path="res://icon.svg" id="1_epypp"]
-[ext_resource type="Texture2D" uid="uid://bfipe6rjxsun7" path="res://Game Over.png" id="1_wtcfe"]
-[ext_resource type="Texture2D" uid="uid://cf56ejivvh5n6" path="res://Button.png" id="2_0e48y"]
+[ext_resource type="Texture2D" uid="uid://bfipe6rjxsun7" path="res://Sprites/Game Over.png" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://cf56ejivvh5n6" path="res://Sprites/Button.png" id="2_0e48y"]
 
 [node name="Node" type="Node" unique_id=1578584066]
 
