@@ -6,5 +6,5 @@ func _ready() -> void:
 	wait_time = spawn_rate
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	pass
