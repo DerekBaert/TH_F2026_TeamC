@@ -8,6 +8,7 @@ var player
 func _ready() -> void:
 	NodeRefs.enemy_ref = self
 	player = NodeRefs.player_ref
+	lock_rotation = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
