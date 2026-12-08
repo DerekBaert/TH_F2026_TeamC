@@ -11,3 +11,5 @@ func _on_enemy_timer_timeout() -> void:
 	progress_ratio = randf()
 
 	enemy.position = position
+	
+	add_child(enemy)

@@ -188,9 +188,8 @@ scale = Vector2(0.7494285, 0.690121)
 curve = SubResource("Curve2D_6kg2q")
 
 [node name="enemy_spawn_location" type="PathFollow2D" parent="enemy_path" unique_id=1751216423]
-position = Vector2(827.80597, -8.439969)
+position = Vector2(1300.045, 776.592)
 rotation = -0.0025876004
-progress = 3115.6272
 rotates = false
 script = ExtResource("9_5lbek")
 enemy_scene = ExtResource("10_wn11k")
