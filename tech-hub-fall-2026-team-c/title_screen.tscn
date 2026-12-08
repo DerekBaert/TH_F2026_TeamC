@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b8l05gvjdi1c7"]
+
+[ext_resource type="Texture2D" uid="uid://v3nn465acs51" path="res://icon.svg" id="1_ig5kc"]
+[ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="2_05l2w"]
+[ext_resource type="Script" uid="uid://dci1n5ag0cr6e" path="res://quit.gd" id="3_hafda"]
+
+[node name="Node2D" type="Node2D" unique_id=1068711399]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1862603848]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(584, 357)
+scale = Vector2(11.140625, 7.1484375)
+texture = ExtResource("1_ig5kc")
+
+[node name="FullTitleScreen" type="Sprite2D" parent="." unique_id=1884135320]
+position = Vector2(564.62506, 325.25)
+scale = Vector2(0.4185791, 0.31665036)
+texture = ExtResource("2_05l2w")
+
+[node name="Quit" type="Button" parent="." unique_id=1145820382]
+modulate = Color(1, 1, 1, 0)
+offset_left = 752.2625
+offset_top = 381.43982
+offset_right = 924.8885
+offset_bottom = 442.96204
+rotation = -0.2617994
+script = ExtResource("3_hafda")
+
+[node name="Play" type="Button" parent="." unique_id=2050166147]
+modulate = Color(1, 1, 1, 0)
+offset_left = 178.83345
+offset_top = 387.66278
+offset_right = 389.3922
+offset_bottom = 457.3092
+rotation = 0.08726646
+
+[connection signal="pressed" from="Quit" to="Quit" method="_on_pressed"]
