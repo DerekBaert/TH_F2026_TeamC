@@ -3,13 +3,14 @@
 [ext_resource type="Script" uid="uid://dvrmnfwin3mjq" path="res://Scripts/node.gd" id="1_qbx8x"]
 [ext_resource type="PackedScene" uid="uid://cse1b67xx7w6o" path="res://Nodes/player.tscn" id="2_ks80x"]
 [ext_resource type="Script" uid="uid://buxuion076xgn" path="res://Scripts/projectile.gd" id="3_juma8"]
-[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://Sprites/electric attack sprite sheet.png" id="4_xivsx"]
-[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://Sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
-[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://Sprites/ice attack sprite sheet.png" id="6_wn11k"]
+[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="4_xivsx"]
+[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
+[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="6_wn11k"]
 [ext_resource type="PackedScene" uid="uid://bovkgj6kyvm7w" path="res://Nodes/damage_test.tscn" id="7_lq46y"]
-[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://Sprites/GRASS.png" id="8_ks80x"]
+[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
 [ext_resource type="Script" uid="uid://bkaerhdwu50tf" path="res://Scripts/enemy_spawner.gd" id="9_5lbek"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
+[ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
 [ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_timer.gd" id="10_xivsx"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
@@ -128,7 +129,7 @@ animations = [{
 
 [sub_resource type="Curve2D" id="Curve2D_6kg2q"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1300.045, 776.592, 0, 0, 0, 0, -101.02253, 779.31104, 0, 0, 0, 0, -100.02816, -7.404686, 0, 0, 0, 0, 1301.0394, -11.030098, 0, 0, 0, 0, 1300.045, 776.592)
+"points": PackedVector2Array(0, 0, 0, 0, 1300.045, 776.592, 0, 0, 0, 0, -101.02253, 779.31104, 0, 0, 0, 0, -100.02816, -7.404686, 0, 0, 0, 0, 1290.7046, -8.956474, 0, 0, 0, 0, 1300.045, 776.592)
 }
 point_count = 5
 
@@ -181,19 +182,20 @@ position = Vector2(1477, 145.00002)
 scale = Vector2(5, 5)
 texture = ExtResource("8_ks80x")
 
-[node name="Path2D" type="Path2D" parent="." unique_id=857534792]
-position = Vector2(-3.4055102, -81.83026)
-scale = Vector2(1.0056617, 1.1033211)
+[node name="enemy_path" type="Path2D" parent="." unique_id=857534792]
+position = Vector2(155.70918, 71.18105)
+scale = Vector2(0.7494285, 0.690121)
 curve = SubResource("Curve2D_6kg2q")
 
-[node name="PathFollow2D" type="PathFollow2D" parent="Path2D" unique_id=1751216423]
-position = Vector2(827.8048, -9.8055525)
+[node name="enemy_spawn_location" type="PathFollow2D" parent="enemy_path" unique_id=1751216423]
+position = Vector2(827.80597, -8.439969)
 rotation = -0.0025876004
 progress = 3115.6272
 rotates = false
 script = ExtResource("9_5lbek")
+enemy_scene = ExtResource("10_wn11k")
 
-[node name="Sprite2D" type="Sprite2D" parent="Path2D/PathFollow2D" unique_id=888758022]
+[node name="Sprite2D" type="Sprite2D" parent="enemy_path/enemy_spawn_location" unique_id=888758022]
 
 [node name="HUD" parent="." unique_id=986730478 instance=ExtResource("9_juma8")]
 
@@ -201,5 +203,5 @@ script = ExtResource("9_5lbek")
 autostart = true
 script = ExtResource("10_xivsx")
 
-[connection signal="timeout" from="enemy_timer" to="Path2D/PathFollow2D" method="_on_enemy_timer_timeout"]
+[connection signal="timeout" from="enemy_timer" to="enemy_path/enemy_spawn_location" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_timer" method="_on_timeout"]
