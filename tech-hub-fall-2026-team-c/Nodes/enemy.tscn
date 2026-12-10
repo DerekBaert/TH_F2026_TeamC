@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b2xeg5sdx4fbb"]
 
 [ext_resource type="Script" uid="uid://cyml5y8elp6e" path="res://Scripts/Enemy_movement.gd" id="1_hrxw6"]
-[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://Sprites/icon.svg" id="2_jpxen"]
+[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://sprites/icon.svg" id="2_jpxen"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
 animations = [{
@@ -27,3 +27,4 @@ animation = &"Enemy_test"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=427793989]
 shape = SubResource("CircleShape2D_b5ro8")
+disabled = true
