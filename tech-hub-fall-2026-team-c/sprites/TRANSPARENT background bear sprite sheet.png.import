@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dsrlxecisy8gs"
-path="res://.godot/imported/TRANSPARENT background bear sprite sheet.png-90c3bad17670a815fd01136b7e8825dd.ctex"
+path="res://.godot/imported/TRANSPARENT background bear sprite sheet.png-c263ddfec9cf8f639b8ba5d2aa77f3a6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/TRANSPARENT background bear sprite sheet.png"
-dest_files=["res://.godot/imported/TRANSPARENT background bear sprite sheet.png-90c3bad17670a815fd01136b7e8825dd.ctex"]
+source_file="res://Sprites/TRANSPARENT background bear sprite sheet.png"
+dest_files=["res://.godot/imported/TRANSPARENT background bear sprite sheet.png-c263ddfec9cf8f639b8ba5d2aa77f3a6.ctex"]
 
 [params]
 
