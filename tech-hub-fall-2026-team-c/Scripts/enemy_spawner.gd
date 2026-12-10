@@ -1,4 +1,4 @@
-extends PathFollow2D
+extends Path2D
 
 @export var enemy_scene: PackedScene
 # Called when the node enters the scene tree for the first time.
@@ -6,10 +6,11 @@ extends PathFollow2D
 
 
 func _on_enemy_timer_timeout() -> void:
+	
 	var enemy = enemy_scene.instantiate()
 	
-	progress_ratio = randf()
-
-	enemy.position = position
+	$enemy_spawn_location.progress_ratio = randf()
 	
+	enemy.position = $enemy_spawn_location.position
+
 	add_child(enemy)

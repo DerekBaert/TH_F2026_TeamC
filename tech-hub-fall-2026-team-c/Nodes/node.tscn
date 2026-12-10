@@ -3,10 +3,10 @@
 [ext_resource type="Script" uid="uid://dvrmnfwin3mjq" path="res://Scripts/node.gd" id="1_qbx8x"]
 [ext_resource type="PackedScene" uid="uid://cse1b67xx7w6o" path="res://Nodes/player.tscn" id="2_ks80x"]
 [ext_resource type="Script" uid="uid://buxuion076xgn" path="res://Scripts/projectile.gd" id="3_juma8"]
-[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://Sprites/electric attack sprite sheet.png" id="4_xivsx"]
-[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://Sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
-[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://Sprites/ice attack sprite sheet.png" id="6_wn11k"]
-[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://Sprites/GRASS.png" id="8_ks80x"]
+[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="4_xivsx"]
+[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
+[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="6_wn11k"]
+[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
 [ext_resource type="Script" uid="uid://bkaerhdwu50tf" path="res://Scripts/enemy_spawner.gd" id="9_5lbek"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
 [ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
@@ -183,13 +183,13 @@ texture = ExtResource("8_ks80x")
 position = Vector2(155.70918, 71.18105)
 scale = Vector2(0.7494285, 0.690121)
 curve = SubResource("Curve2D_6kg2q")
+script = ExtResource("9_5lbek")
+enemy_scene = ExtResource("10_wn11k")
 
 [node name="enemy_spawn_location" type="PathFollow2D" parent="enemy_path" unique_id=1751216423]
 position = Vector2(1300.045, 776.592)
 rotation = -0.0025876004
 rotates = false
-script = ExtResource("9_5lbek")
-enemy_scene = ExtResource("10_wn11k")
 
 [node name="Sprite2D" type="Sprite2D" parent="enemy_path/enemy_spawn_location" unique_id=888758022]
 
@@ -205,5 +205,6 @@ volume_db = -6.69
 autoplay = true
 parameters/looping = true
 
+[connection signal="timeout" from="enemy_timer" to="enemy_path" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path/enemy_spawn_location" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_timer" method="_on_timeout"]
