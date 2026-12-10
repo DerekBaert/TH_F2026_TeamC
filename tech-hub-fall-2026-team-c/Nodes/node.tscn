@@ -3,16 +3,20 @@
 [ext_resource type="Script" uid="uid://dvrmnfwin3mjq" path="res://Scripts/node.gd" id="1_qbx8x"]
 [ext_resource type="PackedScene" uid="uid://cse1b67xx7w6o" path="res://Nodes/player.tscn" id="2_ks80x"]
 [ext_resource type="Script" uid="uid://buxuion076xgn" path="res://Scripts/projectile.gd" id="3_juma8"]
-[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://Sprites/electric attack sprite sheet.png" id="4_xivsx"]
-[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://Sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
-[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://Sprites/ice attack sprite sheet.png" id="6_wn11k"]
-[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://Sprites/GRASS.png" id="8_ks80x"]
+[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="4_xivsx"]
+[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
+[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="6_wn11k"]
+[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
 [ext_resource type="Script" uid="uid://bkaerhdwu50tf" path="res://Scripts/enemy_spawner.gd" id="9_5lbek"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
 [ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
 [ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_timer.gd" id="10_xivsx"]
 [ext_resource type="AudioStream" uid="uid://cepyb2uitq5x6" path="res://Music/Gameplay.mp3" id="12_wn11k"]
-[ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://Sprites/pixilart-drawing (9).png" id="13_lq46y"]
+[ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://sprites/pixilart-drawing (9).png" id="13_lq46y"]
+[ext_resource type="Texture2D" uid="uid://pvxtg22eits1" path="res://sprites/pixil-frame-0 (11).png" id="14_f6a62"]
+[ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://sprites/pixil-frame-0 (2).png" id="15_07sab"]
+[ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://sprites/pixil-frame-0 (4).png" id="16_wwli2"]
+[ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://sprites/pixil-frame-0 (5).png" id="17_v80a0"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
 radius = 34.915726
@@ -182,7 +186,6 @@ transform = Transform2D(1, 0, 0, 1, 500, 0)
 motion_mirroring = Vector2(1250, 1250)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=630823584]
-z_index = -10
 position = Vector2(-1023, 145.00002)
 scale = Vector2(5, 5)
 texture = ExtResource("8_ks80x")
@@ -293,6 +296,114 @@ rotation = -1.5631031
 scale = Vector2(0.21738948, 0.19164693)
 skew = 0.0022057295
 shape = SubResource("RectangleShape2D_np0f6")
+
+[node name="PixilFrame0(11)" type="Sprite2D" parent="." unique_id=1943770836]
+z_index = -67
+position = Vector2(4, 1035)
+scale = Vector2(5.0699997, 2.2740002)
+texture = ExtResource("14_f6a62")
+
+[node name="PixilFrame0(11)2" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1975412559]
+z_index = -67
+position = Vector2(181.0651, -7.0360107)
+scale = Vector2(0.6974359, 0.8161828)
+texture = ExtResource("14_f6a62")
+
+[node name="PixilFrame0(11)3" type="Sprite2D" parent="PixilFrame0(11)" unique_id=865175521]
+z_index = -67
+position = Vector2(337.86984, -10.554077)
+scale = Vector2(0.77534515, 0.77924335)
+texture = ExtResource("14_f6a62")
+
+[node name="PixilFrame0(11)4" type="Sprite2D" parent="PixilFrame0(11)" unique_id=799720629]
+z_index = -67
+position = Vector2(499.8028, -9.124878)
+scale = Vector2(0.73846173, 0.7889181)
+texture = ExtResource("14_f6a62")
+
+[node name="PixilFrame0(2)" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1320582221]
+z_index = 67
+position = Vector2(492.01187, 177.66055)
+scale = Vector2(0.5988166, 1.1890941)
+texture = ExtResource("15_07sab")
+
+[node name="PixilFrame0(2)2" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1178910405]
+z_index = 67
+position = Vector2(437.96848, -489.8856)
+scale = Vector2(0.6319527, 1.2700087)
+texture = ExtResource("15_07sab")
+
+[node name="PixilFrame0(2)3" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1768193944]
+z_index = 67
+position = Vector2(-22.287971, -598.94464)
+scale = Vector2(0.57672584, 1.2700089)
+texture = ExtResource("15_07sab")
+
+[node name="PixilFrame0(2)4" type="Sprite2D" parent="PixilFrame0(11)" unique_id=617814481]
+z_index = 67
+position = Vector2(254.5365, -396.6578)
+scale = Vector2(0.5499014, 1.1398416)
+texture = ExtResource("15_07sab")
+
+[node name="PixilFrame0(2)5" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1084274520]
+z_index = 67
+position = Vector2(6.311634, 230.87068)
+scale = Vector2(0.56962526, 1.2049251)
+texture = ExtResource("15_07sab")
+
+[node name="PixilFrame0(4)" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1138164508]
+z_index = -67
+position = Vector2(395.06906, 284.41068)
+scale = Vector2(0.30138072, 0.7549107)
+texture = ExtResource("16_wwli2")
+
+[node name="PixilFrame0(4)2" type="Sprite2D" parent="PixilFrame0(11)" unique_id=2110767137]
+z_index = -67
+position = Vector2(109.861946, 127.528595)
+scale = Vector2(0.2627219, 0.636177)
+texture = ExtResource("16_wwli2")
+
+[node name="PixilFrame0(4)3" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1427598458]
+z_index = -67
+position = Vector2(-39.053257, -277.0448)
+scale = Vector2(0.19723867, 0.43975368)
+texture = ExtResource("16_wwli2")
+
+[node name="PixilFrame0(4)4" type="Sprite2D" parent="PixilFrame0(11)" unique_id=357247228]
+z_index = -67
+position = Vector2(488.36295, -191.7326)
+scale = Vector2(0.27928996, 0.5570213)
+texture = ExtResource("16_wwli2")
+
+[node name="PixilFrame0(5)" type="Sprite2D" parent="PixilFrame0(11)" unique_id=99641929]
+z_index = -67
+position = Vector2(358.4813, -125.3298)
+scale = Vector2(0.17278107, 0.32717675)
+texture = ExtResource("17_v80a0")
+
+[node name="PixilFrame0(5)2" type="Sprite2D" parent="PixilFrame0(11)" unique_id=641029699]
+z_index = -67
+position = Vector2(195.46355, 250.21988)
+scale = Vector2(0.15621303, 0.33773082)
+texture = ExtResource("17_v80a0")
+
+[node name="PixilFrame0(5)3" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1762077246]
+z_index = -67
+position = Vector2(342.2091, -539.57776)
+scale = Vector2(0.19723867, 0.43975368)
+texture = ExtResource("17_v80a0")
+
+[node name="PixilFrame0(2)6" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1410806321]
+z_index = 67
+position = Vector2(284.61542, 145.5585)
+scale = Vector2(0.53570026, 1.0923481)
+texture = ExtResource("15_07sab")
+
+[node name="PixilFrame0(4)5" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1191197765]
+z_index = -67
+position = Vector2(116.17358, -606.8601)
+scale = Vector2(0.19723867, 0.43975368)
+texture = ExtResource("16_wwli2")
 
 [connection signal="timeout" from="enemy_timer" to="enemy_path" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path/enemy_spawn_location" method="_on_enemy_timer_timeout"]
