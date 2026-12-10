@@ -154,6 +154,7 @@ skew = 1.1554079
 shape = SubResource("CircleShape2D_b0f1q")
 
 [node name="Magic Sprites" type="AnimatedSprite2D" parent="Projectile" unique_id=538556385]
+z_index = 50
 position = Vector2(3.4688396, 7.314251)
 scale = Vector2(0.11104604, 0.5792431)
 sprite_frames = SubResource("SpriteFrames_wjaq8")
