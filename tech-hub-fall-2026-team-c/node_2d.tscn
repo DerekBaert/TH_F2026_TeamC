@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://djv5u0pcsykr8"]
+
+[ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://sprites/IMG_0179.png" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1068711399]
+
+[node name="Img0179" type="Sprite2D" parent="." unique_id=1357068860]
+position = Vector2(578.99994, 326)
+scale = Vector2(0.5673828, 0.32128906)
+texture = ExtResource("1_0e48y")
+
+[node name="FullTitleScreen" type="Sprite2D" parent="Img0179" unique_id=1884135320]
+position = Vector2(-29.962006, 4.4822693e-05)
+scale = Vector2(0.73773676, 0.98784196)
+texture = ExtResource("1_wtcfe")
+
+[node name="Quit" type="Button" parent="." unique_id=1145820382]
+modulate = Color(1, 1, 1, 0)
+offset_left = 750.7491
+offset_top = 384.11942
+offset_right = 927.91394
+offset_bottom = 449.20578
+rotation = -0.2635447
+
+[node name="Play" type="Button" parent="." unique_id=2050166147]
+modulate = Color(1, 1, 1, 0)
+offset_left = 189.12666
+offset_top = 388.56332
+offset_right = 389.3529
+offset_bottom = 458.20975
+rotation = 0.08726646
