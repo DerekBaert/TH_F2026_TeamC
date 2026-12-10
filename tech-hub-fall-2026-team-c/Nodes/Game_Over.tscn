@@ -31,7 +31,7 @@ text = "Try Again?"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." index="4" unique_id=649944106]
+[node name="Death" type="AudioStreamPlayer" parent="." index="4" unique_id=649944106]
 stream = ExtResource("3_vsxu1")
 autoplay = true
 
