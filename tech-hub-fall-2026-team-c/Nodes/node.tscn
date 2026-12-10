@@ -129,7 +129,7 @@ animations = [{
 
 [sub_resource type="Curve2D" id="Curve2D_6kg2q"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, 1300.045, 776.592, 0, 0, 0, 0, -101.02253, 779.31104, 0, 0, 0, 0, -100.02816, -7.404686, 0, 0, 0, 0, 1290.7046, -8.956474, 0, 0, 0, 0, 1300.045, 776.592)
+"points": PackedVector2Array(0, 0, 0, 0, 1300.045, 776.592, 0, 0, 0, 0, -101.02253, 779.31104, 0, 0, 0, 0, -99.6882, -13.303535, 0, 0, 0, 0, 1290.7046, -8.956474, 0, 0, 0, 0, 1300.045, 776.592)
 }
 point_count = 5
 
@@ -180,8 +180,8 @@ scale = Vector2(5, 5)
 texture = ExtResource("8_ks80x")
 
 [node name="enemy_path" type="Path2D" parent="." unique_id=857534792]
-position = Vector2(155.70918, 71.18105)
-scale = Vector2(0.7494285, 0.690121)
+position = Vector2(-58.17622, -138.98067)
+scale = Vector2(1.0970206, 1.2793103)
 curve = SubResource("Curve2D_6kg2q")
 script = ExtResource("9_5lbek")
 enemy_scene = ExtResource("10_wn11k")
