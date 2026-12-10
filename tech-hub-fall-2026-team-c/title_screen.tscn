@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8l05gvjdi1c7"]
 
-[ext_resource type="Texture2D" uid="uid://v3nn465acs51" path="res://icon.svg" id="1_ig5kc"]
+[ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://Sprites/IMG_0179.png" id="1_hafda"]
 [ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="2_05l2w"]
 [ext_resource type="Script" uid="uid://dci1n5ag0cr6e" path="res://quit.gd" id="3_hafda"]
 [ext_resource type="Script" uid="uid://b685quomc1pjv" path="res://play.gd" id="4_05l2w"]
@@ -8,11 +8,15 @@
 
 [node name="Node2D" type="Node2D" unique_id=1068711399]
 
-[node name="Icon" type="Sprite2D" parent="." unique_id=1862603848]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(584, 357)
-scale = Vector2(11.140625, 7.1484375)
-texture = ExtResource("1_ig5kc")
+[node name="Img0179" type="Sprite2D" parent="." unique_id=533303943]
+position = Vector2(578.99994, 326)
+scale = Vector2(0.5673828, 0.32128906)
+texture = ExtResource("1_hafda")
+
+[node name="FullTitleScreen" type="Sprite2D" parent="Img0179" unique_id=1960782353]
+position = Vector2(-29.962006, 4.4822693e-05)
+scale = Vector2(0.73773676, 0.98784196)
+texture = ExtResource("2_05l2w")
 
 [node name="FullTitleScreen" type="Sprite2D" parent="." unique_id=1884135320]
 position = Vector2(564.62506, 325.25)
