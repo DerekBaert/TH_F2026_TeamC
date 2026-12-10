@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="2_05l2w"]
 [ext_resource type="Script" uid="uid://dci1n5ag0cr6e" path="res://quit.gd" id="3_hafda"]
 [ext_resource type="Script" uid="uid://b685quomc1pjv" path="res://play.gd" id="4_05l2w"]
-[ext_resource type="AudioStream" uid="uid://ck10kr515tgf1" path="res://Music/mp3 (mp3cut.net)-[AudioTrimmer.com].mp3" id="5_hafda"]
+[ext_resource type="AudioStream" uid="uid://ck10kr515tgf1" path="res://Music/Main_Menu.mp3" id="5_hafda"]
 
 [node name="Node2D" type="Node2D" unique_id=1068711399]
 
