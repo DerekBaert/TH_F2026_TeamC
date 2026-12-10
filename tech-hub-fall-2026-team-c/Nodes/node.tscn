@@ -3,16 +3,16 @@
 [ext_resource type="Script" uid="uid://dvrmnfwin3mjq" path="res://Scripts/node.gd" id="1_qbx8x"]
 [ext_resource type="PackedScene" uid="uid://cse1b67xx7w6o" path="res://Nodes/player.tscn" id="2_ks80x"]
 [ext_resource type="Script" uid="uid://buxuion076xgn" path="res://Scripts/projectile.gd" id="3_juma8"]
-[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://sprites/electric attack sprite sheet.png" id="4_xivsx"]
-[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
-[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://sprites/ice attack sprite sheet.png" id="6_wn11k"]
-[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://sprites/GRASS.png" id="8_ks80x"]
+[ext_resource type="Texture2D" uid="uid://bqn5p8s22vnqj" path="res://Sprites/electric attack sprite sheet.png" id="4_xivsx"]
+[ext_resource type="Texture2D" uid="uid://c4wabfn0xjmuc" path="res://Sprites/revamped fire attack sprite sheet.png" id="5_5lbek"]
+[ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://Sprites/ice attack sprite sheet.png" id="6_wn11k"]
+[ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://Sprites/GRASS.png" id="8_ks80x"]
 [ext_resource type="Script" uid="uid://bkaerhdwu50tf" path="res://Scripts/enemy_spawner.gd" id="9_5lbek"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
 [ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
 [ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_timer.gd" id="10_xivsx"]
 [ext_resource type="AudioStream" uid="uid://cepyb2uitq5x6" path="res://Music/Gameplay.mp3" id="12_wn11k"]
-[ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://sprites/pixilart-drawing (9).png" id="13_lq46y"]
+[ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://Sprites/pixilart-drawing (9).png" id="13_lq46y"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
 radius = 34.915726
@@ -134,6 +134,18 @@ _data = {
 }
 point_count = 5
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6jy8t"]
+size = Vector2(4146, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_axhqj"]
+size = Vector2(3819, 209.49979)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_marsx"]
+size = Vector2(232.99905, 3082)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_np0f6"]
+size = Vector2(355.00024, 3127)
+
 [node name="Node" type="Node" unique_id=1539186432]
 script = ExtResource("1_qbx8x")
 
@@ -207,29 +219,80 @@ volume_db = -6.69
 autoplay = true
 parameters/looping = true
 
-[node name="PixilartDrawing(9)" type="Sprite2D" parent="." unique_id=214152358]
-position = Vector2(1287.5315, 1742)
-scale = Vector2(7.251771, 3.725002)
+[node name="CharacterBody2D3" type="CharacterBody2D" parent="." unique_id=198303689]
+position = Vector2(1540, 2456)
+rotation = -1.5959432
+scale = Vector2(125.24243, 110.41589)
+skew = -0.0022051334
+
+[node name="PixilartDrawing(9)" type="Sprite2D" parent="CharacterBody2D3" unique_id=214152358]
+position = Vector2(5.833788, -1.7905273)
+rotation = 1.5949103
+scale = Vector2(0.06567537, 0.033549964)
+skew = 0.0044095516
 texture = ExtResource("13_lq46y")
 
-[node name="PixilartDrawing(9)2" type="Sprite2D" parent="PixilartDrawing(9)" unique_id=1701134579]
-position = Vector2(252.67162, -293.79718)
-rotation = 1.5663136
-scale = Vector2(1.4007615, 0.6343952)
-skew = -0.0125050545
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D3" unique_id=102946536]
+position = Vector2(4.120862, -3.6242256)
+rotation = 1.5949104
+scale = Vector2(0.009056458, 0.007984796)
+skew = 0.0044095516
+shape = SubResource("RectangleShape2D_6jy8t")
+
+[node name="CharacterBody2D4" type="CharacterBody2D" parent="." unique_id=1184155217]
+position = Vector2(1151, 1871)
+rotation = 3.122967
+scale = Vector2(24.002995, 24.00253)
+skew = 0.0022057295
+
+[node name="PixilartDrawing(9)4" type="Sprite2D" parent="CharacterBody2D4" unique_id=420205968]
+position = Vector2(-9.489825, 113.53494)
+rotation = -3.1229672
+scale = Vector2(0.29754454, 0.17518349)
+skew = -0.0022051334
 texture = ExtResource("13_lq46y")
 
-[node name="PixilartDrawing(9)3" type="Sprite2D" parent="PixilartDrawing(9)" unique_id=291358413]
-position = Vector2(-238.08409, -288.32196)
-rotation = 1.575279
-scale = Vector2(1.4116423, 0.6481863)
-skew = 0.012504935
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D4" unique_id=104973854]
+position = Vector2(-5.531616, 112.285706)
+rotation = -3.1229672
+scale = Vector2(0.04166318, 0.041660767)
+skew = -0.002204895
+shape = SubResource("RectangleShape2D_axhqj")
+
+[node name="CharacterBody2D2" type="CharacterBody2D" parent="." unique_id=1051860010]
+position = Vector2(-489.00024, 663)
+rotation = 1.5620697
+scale = Vector2(5.2179856, 4.5999994)
+
+[node name="PixilartDrawing(9)3" type="Sprite2D" parent="CharacterBody2D2" unique_id=291358413]
+position = Vector2(-1.9708776, -17.846436)
+rotation = 0.019797495
+scale = Vector2(1.0078118, 1.0217044)
+skew = -0.004410982
 texture = ExtResource("13_lq46y")
 
-[node name="PixilartDrawing(9)4" type="Sprite2D" parent="PixilartDrawing(9)" unique_id=420205968]
-position = Vector2(-1.1764526, -692.013)
-scale = Vector2(0.9848168, 1.1288582)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=260393870]
+position = Vector2(-15.454636, 40.82688)
+rotation = -1.5631031
+scale = Vector2(0.21738948, 0.19164693)
+skew = 0.0022057295
+shape = SubResource("RectangleShape2D_marsx")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=595000186]
+position = Vector2(2954, 566)
+rotation = 1.5620697
+scale = Vector2(5.2179856, 4.5999994)
+
+[node name="PixilartDrawing(9)2" type="Sprite2D" parent="CharacterBody2D" unique_id=1701134579]
+position = Vector2(15.915916, -35.897705)
 texture = ExtResource("13_lq46y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=2085010995]
+position = Vector2(6.927582, -41.019714)
+rotation = -1.5631031
+scale = Vector2(0.21738948, 0.19164693)
+skew = 0.0022057295
+shape = SubResource("RectangleShape2D_np0f6")
 
 [connection signal="timeout" from="enemy_timer" to="enemy_path" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path/enemy_spawn_location" method="_on_enemy_timer_timeout"]

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chaenqecijr3o"
-path="res://.godot/imported/IBALL AND ICUP sprite sheet.png-b3c04bb2df31537d20ae7f2ce29459c9.ctex"
+path="res://.godot/imported/IBALL AND ICUP sprite sheet.png-e195752571855144a28dfdd0a65d9347.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/IBALL AND ICUP sprite sheet.png"
-dest_files=["res://.godot/imported/IBALL AND ICUP sprite sheet.png-b3c04bb2df31537d20ae7f2ce29459c9.ctex"]
+source_file="res://Sprites/IBALL AND ICUP sprite sheet.png"
+dest_files=["res://.godot/imported/IBALL AND ICUP sprite sheet.png-e195752571855144a28dfdd0a65d9347.ctex"]
 
 [params]
 
