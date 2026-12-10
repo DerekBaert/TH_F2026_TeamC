@@ -1,5 +1,5 @@
 extends Button
 
 func _on_pressed() -> void:
-	await get_tree().create_timer(.7).timeout
+	await get_tree().create_timer(.5).timeout
 	get_tree().change_scene_to_file("res://Nodes/node.tscn")
