@@ -1,5 +1,38 @@
 [gd_scene format=3 uid="uid://ecgtsmbohnai"]
 
-[ext_resource type="PackedScene" uid="uid://bpjnttmbm7632" path="res://Nodes/node_2d.tscn" id="1_sy5k4"]
+[ext_resource type="PackedScene" uid="uid://d168wtrtrcbae" path="res://Nodes/node_2d.tscn" id="1_sy5k4"]
+[ext_resource type="Script" uid="uid://bgpv1d1pm3hlk" path="res://Nodes/retry.gd" id="2_hyyfe"]
+[ext_resource type="AudioStream" uid="uid://c83i7jubny0j2" path="res://Music/Death.mp3" id="3_vsxu1"]
 
 [node name="Node" unique_id=1578584066 instance=ExtResource("1_sy5k4")]
+
+[node name="Icon" parent="." index="0" unique_id=1805763804]
+position = Vector2(575, 329)
+
+[node name="Button2" parent="." index="2" unique_id=285578195]
+position = Vector2(555, 566)
+
+[node name="Button" parent="Button2" index="0" unique_id=1657234681]
+modulate = Color(1, 1, 1, 0)
+offset_left = -1902.4838
+offset_top = -2182.009
+offset_right = -170.09229
+offset_bottom = -1776.2732
+text = ""
+script = ExtResource("2_hyyfe")
+
+[node name="Label" type="Label" parent="." index="3" unique_id=6060234]
+offset_left = 377.0
+offset_top = 495.0
+offset_right = 732.0
+offset_bottom = 602.0
+theme_override_font_sizes/font_size = 50
+text = "Try Again?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." index="4" unique_id=649944106]
+stream = ExtResource("3_vsxu1")
+autoplay = true
+
+[connection signal="pressed" from="Button2/Button" to="Button2/Button" method="_on_pressed"]

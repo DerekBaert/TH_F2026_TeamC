@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Mad Wizard TH-2026 Team C"
-run/main_scene="uid://b8l05gvjdi1c7"
+run/main_scene="uid://ecgtsmbohnai"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
