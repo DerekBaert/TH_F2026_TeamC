@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8l05gvjdi1c7"]
 
-[ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://sprites/IMG_0179.png" id="1_hafda"]
+[ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://Sprites/IMG_0179.png" id="1_hafda"]
 [ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="2_05l2w"]
 [ext_resource type="Script" uid="uid://dci1n5ag0cr6e" path="res://quit.gd" id="3_hafda"]
 [ext_resource type="Script" uid="uid://b685quomc1pjv" path="res://play.gd" id="4_05l2w"]
@@ -39,7 +39,7 @@ script = ExtResource("3_hafda")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Quit" unique_id=1417586073]
 stream = ExtResource("6_jqemp")
-volume_db = 24.0
+volume_db = 16.0
 
 [node name="Play" type="Button" parent="." unique_id=2050166147]
 modulate = Color(1, 1, 1, 0)
@@ -52,7 +52,7 @@ script = ExtResource("4_05l2w")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Play" unique_id=1180580950]
 stream = ExtResource("6_jqemp")
-volume_db = 24.0
+volume_db = 16.0
 
 [node name="Title theme" type="AudioStreamPlayer" parent="." unique_id=773673224]
 stream = ExtResource("5_hafda")

@@ -24,7 +24,7 @@ script = ExtResource("2_hyyfe")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Button2/Button" index="0" unique_id=978642409]
 stream = ExtResource("3_xix46")
-volume_db = 24.0
+volume_db = 16.0
 
 [node name="Label" type="Label" parent="." index="3" unique_id=6060234]
 offset_left = 377.0
