@@ -4,6 +4,19 @@
 [ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://sprites/icon.svg" id="2_jpxen"]
 [ext_resource type="Script" uid="uid://b1hkm833rs4au" path="res://Scripts/enemy_scripts/enemy_attack.gd" id="3_4erml"]
 [ext_resource type="Script" uid="uid://cwgppclck3kvt" path="res://Scripts/enemy_scripts/enemy_health.gd" id="3_jpxen"]
+[ext_resource type="Texture2D" uid="uid://crf0u8we3ef17" path="res://sprites/sludge sprite sheet.png" id="3_ojtsa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkesy"]
+atlas = ExtResource("3_ojtsa")
+region = Rect2(0, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsd4a"]
+atlas = ExtResource("3_ojtsa")
+region = Rect2(250, 0, 250, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a47nb"]
+atlas = ExtResource("3_ojtsa")
+region = Rect2(500, 0, 250, 250)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
 animations = [{
@@ -14,10 +27,28 @@ animations = [{
 "loop": 1,
 "name": &"Enemy_test",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vkesy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsd4a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a47nb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsd4a")
+}],
+"loop": 1,
+"name": &"Enenmy_one",
+"speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_b5ro8"]
-radius = 39.051247
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ojtsa"]
+radius = 20.0
+height = 50.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_l2qh7"]
 radius = 100.0
@@ -26,12 +57,14 @@ radius = 100.0
 script = ExtResource("1_hrxw6")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1356417205]
+position = Vector2(2, -22)
 sprite_frames = SubResource("SpriteFrames_6kg2q")
-animation = &"Enemy_test"
+animation = &"Enenmy_one"
+frame = 3
+frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=427793989]
-shape = SubResource("CircleShape2D_b5ro8")
-disabled = true
+shape = SubResource("CapsuleShape2D_ojtsa")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=230284513]
 script = ExtResource("3_4erml")
