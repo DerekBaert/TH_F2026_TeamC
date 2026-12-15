@@ -169,6 +169,7 @@ rotation = -1.2252212
 scale = Vector2(1, 0.99999994)
 skew = 1.1554079
 shape = SubResource("CircleShape2D_b0f1q")
+debug_color = Color(0.71984655, 0.20291895, 0.49050194, 0.41960785)
 
 [node name="Magic Sprites" type="AnimatedSprite2D" parent="Projectile" unique_id=538556385]
 z_index = 50
