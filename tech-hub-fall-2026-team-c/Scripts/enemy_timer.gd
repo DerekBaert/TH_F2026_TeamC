@@ -12,4 +12,3 @@ func _on_timeout() -> void:
 	enemies_spawned += 1
 	if(enemies_spawned >= enemies_to_spawn):
 		paused = true
-		print("working")
