@@ -34,6 +34,10 @@ offset_bottom = 428.90842
 rotation = -0.2617994
 script = ExtResource("3_hafda")
 
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Quit" unique_id=1417586073]
+stream = ExtResource("6_jqemp")
+volume_db = 24.0
+
 [node name="Play" type="Button" parent="." unique_id=2050166147]
 modulate = Color(1, 1, 1, 0)
 offset_left = 188.0

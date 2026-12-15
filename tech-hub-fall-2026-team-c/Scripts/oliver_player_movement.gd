@@ -7,6 +7,7 @@ func _ready():
 	NodeRefs.player_ref = self
 
 func get_input():
+	$AudioStreamPlayer2D.play()
 	var input_direction = Input.get_vector("left", "right", "up", "down")
 	velocity = input_direction * speed
 

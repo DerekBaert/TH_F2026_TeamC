@@ -11,6 +11,7 @@ func _physics_process(_delta):
 	move_and_slide()
 	offscreen = (Vector2(-1000, -1000) + $"../Player".position)
 	if Input.is_action_just_pressed("Projectile") and projectile_shot == false:
+		$AudioStreamPlayer2D.play()
 		position = $"../Player".position
 		projectile_shot = true
 		velocity = ((get_global_mouse_position()) - $"../Player".position).normalized() * speed

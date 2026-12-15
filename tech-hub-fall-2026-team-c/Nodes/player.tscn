@@ -140,3 +140,5 @@ shape = SubResource("CapsuleShape2D_sh265")
 process_callback = 0
 position_smoothing_enabled = true
 position_smoothing_speed = 7.0
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=54232537]
