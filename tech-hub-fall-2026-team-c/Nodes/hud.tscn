@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cb2dcdube0y0b"]
 
 [ext_resource type="Script" uid="uid://bf0a0gothox8p" path="res://Scripts/health_bar.gd" id="1_50iqg"]
+[ext_resource type="Script" uid="uid://bxvedqxwq6maw" path="res://Nodes/progress_bar_2.gd" id="2_2c8d1"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_64ctp"]
 bg_color = Color(0.2697816, 0.2780638, 0.26842958, 1)
@@ -19,3 +20,10 @@ theme_override_font_sizes/font_size = 24
 theme_override_styles/background = SubResource("StyleBoxFlat_64ctp")
 theme_override_styles/fill = SubResource("StyleBoxFlat_8sq4i")
 script = ExtResource("1_50iqg")
+
+[node name="ProgressBar2" type="ProgressBar" parent="." unique_id=2000420712]
+offset_left = 22.0
+offset_top = 81.0
+offset_right = 215.0
+offset_bottom = 108.0
+script = ExtResource("2_2c8d1")
