@@ -10,36 +10,39 @@
 [node name="Node2D" type="Node2D" unique_id=1068711399]
 
 [node name="Img0179" type="Sprite2D" parent="." unique_id=533303943]
+z_index = 1
 position = Vector2(576, 324)
 scale = Vector2(0.5673828, 0.32128906)
 texture = ExtResource("1_hafda")
 
-[node name="Black_BG" type="Sprite2D" parent="." unique_id=916155658]
-modulate = Color(0, 0, 0, 1)
-position = Vector2(576, 324)
-scale = Vector2(0.425, 0.275)
-texture = ExtResource("2_05l2w")
-
 [node name="FullTitleScreen" type="Sprite2D" parent="." unique_id=1884135320]
-position = Vector2(576, 324)
-scale = Vector2(0.40673822, 0.2573242)
+z_index = 2
+position = Vector2(576, 324.25)
+scale = Vector2(0.42895508, 0.2888184)
+texture = ExtResource("2_05l2w")
+metadata/_edit_group_ = true
+
+[node name="Black_BG" type="Sprite2D" parent="FullTitleScreen" unique_id=916155658]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+scale = Vector2(1.044898, 1.0686907)
 texture = ExtResource("2_05l2w")
 
 [node name="Quit" type="Button" parent="." unique_id=1145820382]
 modulate = Color(1, 1, 1, 0)
-offset_left = 752.00006
-offset_top = 380.00003
-offset_right = 910.84796
-offset_bottom = 428.90842
+offset_left = 780.0
+offset_top = 384.0
+offset_right = 938.8479
+offset_bottom = 432.9084
 rotation = -0.2617994
 script = ExtResource("3_hafda")
 
 [node name="Play" type="Button" parent="." unique_id=2050166147]
 modulate = Color(1, 1, 1, 0)
-offset_left = 188.0
-offset_top = 377.0
-offset_right = 377.07205
-offset_bottom = 431.9641
+offset_left = 183.0
+offset_top = 389.0
+offset_right = 372.07205
+offset_bottom = 443.9641
 rotation = 0.08726646
 script = ExtResource("4_05l2w")
 
