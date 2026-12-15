@@ -8,6 +8,11 @@
 [ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://sprites/dally behind moving sprite sheet.png" id="6_e3gfx"]
 [ext_resource type="Script" uid="uid://p2dhav5ukg04" path="res://Scripts/Dally_Sprites.gd" id="7_x5p36"]
 [ext_resource type="Script" uid="uid://cf48665x23yhn" path="res://Nodes/stamina.gd" id="8_0bouj"]
+[ext_resource type="AudioStream" uid="uid://0gpevulh24uf" path="res://Music/SFX/Footstep1.mp3" id="8_g5gn8"]
+[ext_resource type="AudioStream" uid="uid://m1dhf6d58y3" path="res://Music/SFX/Footstep2.mp3" id="9_6nrtn"]
+[ext_resource type="AudioStream" uid="uid://bukvvyuvyyerx" path="res://Music/SFX/Footstep3.mp3" id="10_hjyf3"]
+[ext_resource type="AudioStream" uid="uid://ct43vn1qxd2ur" path="res://Music/SFX/Footstep4.mp3" id="11_8euyb"]
+[ext_resource type="Script" uid="uid://cfxrsr5q3nhyh" path="res://Nodes/footsteps.gd" id="12_6nrtn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wmu34"]
 atlas = ExtResource("3_sfp35")
@@ -120,6 +125,13 @@ animations = [{
 radius = 344.99997
 height = 1059.9999
 
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_hjyf3"]
+streams_count = 4
+stream_0/stream = ExtResource("8_g5gn8")
+stream_1/stream = ExtResource("9_6nrtn")
+stream_2/stream = ExtResource("10_hjyf3")
+stream_3/stream = ExtResource("11_8euyb")
+
 [node name="Player" type="CharacterBody2D" unique_id=1525216172]
 position = Vector2(577, 324)
 scale = Vector2(0.2, 0.2)
@@ -143,6 +155,10 @@ position_smoothing_enabled = true
 position_smoothing_speed = 7.0
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=54232537]
+stream = SubResource("AudioStreamRandomizer_hjyf3")
+volume_db = 24.0
+pitch_scale = 0.46
+script = ExtResource("12_6nrtn")
 
 [node name="Stamina" type="Node2D" parent="." unique_id=1318097457]
 script = ExtResource("8_0bouj")
