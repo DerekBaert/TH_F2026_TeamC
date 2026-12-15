@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://Sprites/IMG_0179.png" id="1_hafda"]
 [ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="2_05l2w"]
-[ext_resource type="Texture2D" uid="uid://v3nn465acs51" path="res://icon.svg" id="2_tpml5"]
 [ext_resource type="Script" uid="uid://dci1n5ag0cr6e" path="res://quit.gd" id="3_hafda"]
 [ext_resource type="Script" uid="uid://b685quomc1pjv" path="res://play.gd" id="4_05l2w"]
 [ext_resource type="AudioStream" uid="uid://ck10kr515tgf1" path="res://Music/Main_Menu.mp3" id="5_hafda"]
@@ -14,11 +13,11 @@ position = Vector2(576, 324)
 scale = Vector2(0.5673828, 0.32128906)
 texture = ExtResource("1_hafda")
 
-[node name="Black_BG" type="Sprite2D" parent="." unique_id=970266081]
+[node name="Black_BG" type="Sprite2D" parent="." unique_id=916155658]
 modulate = Color(0, 0, 0, 1)
 position = Vector2(576, 324)
-scale = Vector2(7.460937, 4.7421875)
-texture = ExtResource("2_tpml5")
+scale = Vector2(0.425, 0.275)
+texture = ExtResource("2_05l2w")
 
 [node name="FullTitleScreen" type="Sprite2D" parent="." unique_id=1884135320]
 position = Vector2(576, 324)
