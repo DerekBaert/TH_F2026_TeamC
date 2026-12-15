@@ -11,7 +11,7 @@
 [ext_resource type="Script" uid="uid://bkaerhdwu50tf" path="res://Scripts/enemy_spawner.gd" id="9_5lbek"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
 [ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
-[ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_timer.gd" id="10_xivsx"]
+[ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_scripts/enemy_timer.gd" id="10_xivsx"]
 [ext_resource type="AudioStream" uid="uid://cepyb2uitq5x6" path="res://Music/Gameplay.mp3" id="12_wn11k"]
 [ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://sprites/pixilart-drawing (9).png" id="13_lq46y"]
 [ext_resource type="Texture2D" uid="uid://pvxtg22eits1" path="res://sprites/pixil-frame-0 (11).png" id="14_f6a62"]
