@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://b2xeg5sdx4fbb"]
 
-[ext_resource type="Script" uid="uid://cyml5y8elp6e" path="res://Scripts/Enemy_movement.gd" id="1_hrxw6"]
+[ext_resource type="Script" uid="uid://cyml5y8elp6e" path="res://Scripts/enemy_scripts/Enemy_movement.gd" id="1_hrxw6"]
 [ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://sprites/icon.svg" id="2_jpxen"]
-[ext_resource type="Script" uid="uid://cwgppclck3kvt" path="res://Scripts/enemy_health.gd" id="3_jpxen"]
+[ext_resource type="Script" uid="uid://b1hkm833rs4au" path="res://Scripts/enemy_scripts/enemy_attack.gd" id="3_4erml"]
+[ext_resource type="Script" uid="uid://cwgppclck3kvt" path="res://Scripts/enemy_scripts/enemy_health.gd" id="3_jpxen"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_6kg2q"]
 animations = [{
@@ -33,6 +34,7 @@ shape = SubResource("CircleShape2D_b5ro8")
 disabled = true
 
 [node name="Area2D" type="Area2D" parent="." unique_id=230284513]
+script = ExtResource("3_4erml")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=557992663]
 shape = SubResource("CircleShape2D_l2qh7")
@@ -40,3 +42,6 @@ shape = SubResource("CircleShape2D_l2qh7")
 [node name="Node2D" type="Node2D" parent="." unique_id=1697288449]
 script = ExtResource("3_jpxen")
 max_health = 100
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D" to="Area2D" method="_on_body_exited"]
