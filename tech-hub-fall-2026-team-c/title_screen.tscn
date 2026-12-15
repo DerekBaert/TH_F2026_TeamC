@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://b8l05gvjdi1c7"]
 
-[ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://Sprites/IMG_0179.png" id="1_hafda"]
+[ext_resource type="Texture2D" uid="uid://yrbta4n8pnx0" path="res://sprites/IMG_0179.png" id="1_hafda"]
 [ext_resource type="Texture2D" uid="uid://chg8os6txxc3s" path="res://Full Title Screen.png" id="2_05l2w"]
 [ext_resource type="Texture2D" uid="uid://v3nn465acs51" path="res://icon.svg" id="2_tpml5"]
 [ext_resource type="Script" uid="uid://dci1n5ag0cr6e" path="res://quit.gd" id="3_hafda"]
 [ext_resource type="Script" uid="uid://b685quomc1pjv" path="res://play.gd" id="4_05l2w"]
 [ext_resource type="AudioStream" uid="uid://ck10kr515tgf1" path="res://Music/Main_Menu.mp3" id="5_hafda"]
+[ext_resource type="AudioStream" uid="uid://cq5nh3qj2cspk" path="res://Music/SFX/Play-Quit1_Edit.mp3" id="6_jqemp"]
 
 [node name="Node2D" type="Node2D" unique_id=1068711399]
 
@@ -42,6 +43,10 @@ offset_right = 377.07205
 offset_bottom = 431.9641
 rotation = 0.08726646
 script = ExtResource("4_05l2w")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Play" unique_id=1180580950]
+stream = ExtResource("6_jqemp")
+volume_db = 24.0
 
 [node name="Title theme" type="AudioStreamPlayer" parent="." unique_id=773673224]
 stream = ExtResource("5_hafda")
