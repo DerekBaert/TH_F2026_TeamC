@@ -4,7 +4,7 @@ var current_health = max_health
 signal enemy_died
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	NodeRefs.enemy_health_ref = self
 
 
 func take_damage(damage):

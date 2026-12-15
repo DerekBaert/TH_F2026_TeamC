@@ -1,7 +1,7 @@
 extends Node
-
 var projectile_shot = false
 var player_pos
+@onready var enemy_health = NodeRefs.enemy_health_ref 
 
 func _physics_process(_delta):
 	player_pos = $"Player".position

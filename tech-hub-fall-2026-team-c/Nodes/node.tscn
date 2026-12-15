@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://bim550fywmr80" path="res://Sprites/ice attack sprite sheet.png" id="6_wn11k"]
 [ext_resource type="AudioStream" uid="uid://cd4ef2svviphc" path="res://Music/SFX/Fireball1_Edit1.mp3" id="7_wwli2"]
 [ext_resource type="Texture2D" uid="uid://dxoaxbh81x1ad" path="res://Sprites/GRASS.png" id="8_ks80x"]
+[ext_resource type="Script" uid="uid://blujnexdsitt8" path="res://Nodes/projectile_collision.gd" id="8_v80a0"]
 [ext_resource type="Script" uid="uid://bkaerhdwu50tf" path="res://Scripts/enemy_scripts/enemy_spawner.gd" id="9_5lbek"]
 [ext_resource type="PackedScene" uid="uid://cb2dcdube0y0b" path="res://Nodes/hud.tscn" id="9_juma8"]
 [ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
@@ -18,9 +19,6 @@
 [ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://Sprites/pixil-frame-0 (2).png" id="15_07sab"]
 [ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://Sprites/pixil-frame-0 (4).png" id="16_wwli2"]
 [ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://Sprites/pixil-frame-0 (5).png" id="17_v80a0"]
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
-radius = 39.098316
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_54lbs"]
 atlas = ExtResource("4_xivsx")
@@ -133,6 +131,9 @@ animations = [{
 "speed": 1.0
 }]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_b0f1q"]
+radius = 39.098316
+
 [sub_resource type="Curve2D" id="Curve2D_6kg2q"]
 _data = {
 "points": PackedVector2Array(0, 0, 0, 0, 1300.045, 776.592, 0, 0, 0, 0, -101.02253, 779.31104, 0, 0, 0, 0, -99.6882, -13.303535, 0, 0, 0, 0, 1290.7046, -8.956474, 0, 0, 0, 0, 1300.045, 776.592)
@@ -164,14 +165,6 @@ collision_mask = 2
 script = ExtResource("3_juma8")
 metadata/_edit_group_ = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Projectile" unique_id=1352630562]
-position = Vector2(2.4625626, -9.302704)
-rotation = -1.2252212
-scale = Vector2(1, 0.99999994)
-skew = 1.1554079
-shape = SubResource("CircleShape2D_b0f1q")
-debug_color = Color(0.71984655, 0.20291895, 0.49050194, 0.41960785)
-
 [node name="Magic Sprites" type="AnimatedSprite2D" parent="Projectile" unique_id=538556385]
 z_index = 50
 position = Vector2(9.800001, 8.438814)
@@ -183,6 +176,17 @@ frame_progress = 0.22677219
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Projectile" unique_id=1231186771]
 stream = ExtResource("7_wwli2")
 volume_db = 2.391
+
+[node name="Area2D" type="Area2D" parent="Projectile" unique_id=1441762100]
+script = ExtResource("8_v80a0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Projectile/Area2D" unique_id=1352630562]
+position = Vector2(2.4625626, -9.3027)
+rotation = -1.2252212
+scale = Vector2(0.99999994, 0.9999999)
+skew = 1.1554078
+shape = SubResource("CircleShape2D_b0f1q")
+debug_color = Color(0.71984655, 0.20291895, 0.49050194, 0.41960785)
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=355510800]
 offset = Vector2(500, 0)
@@ -423,6 +427,7 @@ position = Vector2(116.17358, -606.8601)
 scale = Vector2(0.19723867, 0.43975368)
 texture = ExtResource("16_wwli2")
 
+[connection signal="body_entered" from="Projectile/Area2D" to="Projectile/Area2D" method="_on_body_entered"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path/enemy_spawn_location" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_timer" method="_on_timeout"]
