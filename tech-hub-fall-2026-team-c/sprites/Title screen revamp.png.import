@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bic0dulatnpub"
-path="res://.godot/imported/Title screen revamp.png-18bdf18bb2d0a589e50698a36722ef52.ctex"
+path="res://.godot/imported/Title screen revamp.png-fceff587d755a7193ca3d9f1c44fa8af.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/Title screen revamp.png"
-dest_files=["res://.godot/imported/Title screen revamp.png-18bdf18bb2d0a589e50698a36722ef52.ctex"]
+source_file="res://Sprites/Title screen revamp.png"
+dest_files=["res://.godot/imported/Title screen revamp.png-fceff587d755a7193ca3d9f1c44fa8af.ctex"]
 
 [params]
 

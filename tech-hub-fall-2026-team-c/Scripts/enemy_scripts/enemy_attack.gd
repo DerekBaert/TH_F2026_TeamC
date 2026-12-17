@@ -18,7 +18,7 @@ func _process(delta: float) -> void:
 			time = 0
 			health.take_damage(attack)
 	else:
-		time = 0 
+		time = speed 
 
 
 func _on_body_entered(body: CharacterBody2D) -> void:
@@ -29,5 +29,4 @@ func _on_body_entered(body: CharacterBody2D) -> void:
 func _on_body_exited(body: CharacterBody2D) -> void:
 	if(body.name == "Player"):
 		in_area = false
-		time = 0
 		$"..".do_walk()
