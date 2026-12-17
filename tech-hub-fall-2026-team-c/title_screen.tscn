@@ -31,10 +31,10 @@ texture = ExtResource("2_05l2w")
 
 [node name="Quit" type="Button" parent="." unique_id=1145820382]
 modulate = Color(1, 1, 1, 0)
-offset_left = 780.0
-offset_top = 384.0
-offset_right = 938.8479
-offset_bottom = 432.9084
+offset_left = 774.51294
+offset_top = 388.81607
+offset_right = 949.20624
+offset_bottom = 445.70474
 rotation = -0.2617994
 script = ExtResource("3_hafda")
 
@@ -44,10 +44,10 @@ volume_db = 16.0
 
 [node name="Play" type="Button" parent="." unique_id=2050166147]
 modulate = Color(1, 1, 1, 0)
-offset_left = 183.0
-offset_top = 389.0
-offset_right = 372.07205
-offset_bottom = 443.9641
+offset_left = 187.69656
+offset_top = 389.4109
+offset_right = 363.6803
+offset_bottom = 440.36777
 rotation = 0.08726646
 script = ExtResource("4_05l2w")
 

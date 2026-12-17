@@ -13,7 +13,7 @@ func _ready() -> void:
 func _enemies_dead(_enemies_dead):
 	enemies_dead += 1
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if(enemies_spawned >= enemies_to_spawn and enemies_dead >= enemies_to_spawn):
 		enemies_spawned = 0
 		enemies_to_spawn += 1
