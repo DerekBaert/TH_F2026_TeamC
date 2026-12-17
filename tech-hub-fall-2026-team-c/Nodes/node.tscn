@@ -144,16 +144,16 @@ _data = {
 point_count = 5
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6jy8t"]
-size = Vector2(4146, 140)
+size = Vector2(4334.9995, 302.99915)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_axhqj"]
-size = Vector2(3819, 209.49979)
+size = Vector2(3858, 476.49918)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_marsx"]
-size = Vector2(232.99905, 3082)
+size = Vector2(461.99902, 3108)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_np0f6"]
-size = Vector2(204.5011, 3053)
+size = Vector2(407.502, 3008)
 
 [node name="Node" type="Node" unique_id=1539186432]
 script = ExtResource("1_qbx8x")
@@ -268,7 +268,7 @@ skew = 0.0044095516
 texture = ExtResource("13_lq46y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D3" unique_id=102946536]
-position = Vector2(4.120862, -3.6242256)
+position = Vector2(3.4497337, -2.7872)
 rotation = 1.5949104
 scale = Vector2(0.009056458, 0.007984796)
 skew = 0.0044095516
@@ -288,7 +288,7 @@ skew = -0.0022051334
 texture = ExtResource("13_lq46y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D4" unique_id=104973854]
-position = Vector2(-5.531616, 112.285706)
+position = Vector2(-4.810646, 117.86179)
 rotation = -3.1229672
 scale = Vector2(0.04166318, 0.041660767)
 skew = -0.002204895
@@ -307,7 +307,7 @@ skew = -0.004410982
 texture = ExtResource("13_lq46y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D2" unique_id=260393870]
-position = Vector2(-15.454636, 40.82688)
+position = Vector2(-18.492237, 61.993176)
 rotation = -1.5631031
 scale = Vector2(0.21738948, 0.19164693)
 skew = 0.0022057295
@@ -323,7 +323,7 @@ position = Vector2(15.915916, -35.897705)
 texture = ExtResource("13_lq46y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=2085010995]
-position = Vector2(13.892334, -24.59137)
+position = Vector2(8.358174, -40.136185)
 rotation = -1.5631031
 scale = Vector2(0.21738948, 0.19164693)
 skew = 0.0022057295
