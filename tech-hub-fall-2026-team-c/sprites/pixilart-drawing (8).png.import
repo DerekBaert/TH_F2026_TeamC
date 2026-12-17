@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1engyrdaxrt8"
-path="res://.godot/imported/pixilart-drawing (8).png-843b29a8c55d746af28162086cb40358.ctex"
+path="res://.godot/imported/pixilart-drawing (8).png-a81eb0a469fca9f31836c0fa6775af14.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/pixilart-drawing (8).png"
-dest_files=["res://.godot/imported/pixilart-drawing (8).png-843b29a8c55d746af28162086cb40358.ctex"]
+source_file="res://Sprites/pixilart-drawing (8).png"
+dest_files=["res://.godot/imported/pixilart-drawing (8).png-a81eb0a469fca9f31836c0fa6775af14.ctex"]
 
 [params]
 
