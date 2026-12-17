@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://bmcgmug6ukqkh" path="res://Sprites/dally right moving sprite sheet.png" id="5_2hphp"]
 [ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://Sprites/dally behind moving sprite sheet.png" id="6_e3gfx"]
 [ext_resource type="Script" uid="uid://p2dhav5ukg04" path="res://Scripts/Dally_Sprites.gd" id="7_x5p36"]
-[ext_resource type="Script" uid="uid://cf48665x23yhn" path="res://Nodes/stamina.gd" id="8_0bouj"]
 [ext_resource type="AudioStream" uid="uid://0gpevulh24uf" path="res://Music/SFX/Footstep1.mp3" id="8_g5gn8"]
 [ext_resource type="AudioStream" uid="uid://m1dhf6d58y3" path="res://Music/SFX/Footstep2.mp3" id="9_6nrtn"]
 [ext_resource type="AudioStream" uid="uid://bukvvyuvyyerx" path="res://Music/SFX/Footstep3.mp3" id="10_hjyf3"]
@@ -125,12 +124,24 @@ animations = [{
 radius = 190.0
 height = 829.99976
 
-[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_hjyf3"]
-streams_count = 4
-stream_0/stream = ExtResource("8_g5gn8")
-stream_1/stream = ExtResource("9_6nrtn")
-stream_2/stream = ExtResource("10_hjyf3")
-stream_3/stream = ExtResource("11_8euyb")
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_4tfic"]
+clip_count = 4
+clip_0/name = &"Footstep 1"
+clip_0/stream = ExtResource("8_g5gn8")
+clip_0/auto_advance = 1
+clip_0/next_clip = 2
+clip_1/name = &"Footstep 2"
+clip_1/stream = ExtResource("9_6nrtn")
+clip_1/auto_advance = 1
+clip_1/next_clip = 1
+clip_2/name = &"Footstep 3"
+clip_2/stream = ExtResource("10_hjyf3")
+clip_2/auto_advance = 1
+clip_2/next_clip = 3
+clip_3/name = &"Footstep 4"
+clip_3/stream = ExtResource("11_8euyb")
+clip_3/auto_advance = 1
+clip_3/next_clip = 2
 
 [node name="Player" type="CharacterBody2D" unique_id=1525216172]
 position = Vector2(577, 324)
@@ -155,10 +166,7 @@ position_smoothing_enabled = true
 position_smoothing_speed = 7.0
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=54232537]
-stream = SubResource("AudioStreamRandomizer_hjyf3")
+stream = SubResource("AudioStreamInteractive_4tfic")
 volume_db = 24.0
 pitch_scale = 0.46
 script = ExtResource("12_6nrtn")
-
-[node name="Stamina" type="Node2D" parent="." unique_id=1318097457]
-script = ExtResource("8_0bouj")
