@@ -12,7 +12,8 @@ func _ready() -> void:
 	NodeRefs.enemy_ref = self
 	if(rand_speed):
 		random_num = randf_range(min_speed,max_speed)
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+	$health.enemy_died.connect(kill_enemy)
+
 func _physics_process(delta: float) -> void:
 	if(walk):
 		if(player):
@@ -25,3 +26,6 @@ func dont_walk():
 	
 func do_walk():
 	walk = true
+
+func kill_enemy():
+	queue_free()

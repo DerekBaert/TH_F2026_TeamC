@@ -20,7 +20,6 @@ func take_damage(damage):
 	current_health -= damage
 	if(current_health < 1):
 		print("die")
-		$AudioStreamPlayer2D.play()
 		get_tree().change_scene_to_file("res://Nodes/Game_Over.tscn")
 		health_changed.emit(current_health, max_health)
 		player_died.emit()

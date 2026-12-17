@@ -68,11 +68,12 @@ shape = SubResource("CapsuleShape2D_ojtsa")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=230284513]
 script = ExtResource("3_4erml")
+attack = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=557992663]
 shape = SubResource("CircleShape2D_l2qh7")
 
-[node name="Node2D" type="Node2D" parent="." unique_id=1697288449]
+[node name="health" type="Node2D" parent="." unique_id=1697288449]
 script = ExtResource("3_jpxen")
 max_health = 100
 

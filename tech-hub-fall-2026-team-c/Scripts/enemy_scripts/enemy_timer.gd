@@ -10,7 +10,7 @@ func _ready() -> void:
 	NodeRefs.enemy_died.connect(_enemies_dead)
 
 
-func _enemies_dead(_enemies_dead):
+func _enemies_dead():
 	enemies_dead += 1
 
 func _process(_delta: float) -> void:
