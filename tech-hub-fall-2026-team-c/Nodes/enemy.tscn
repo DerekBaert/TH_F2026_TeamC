@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://b2xeg5sdx4fbb"]
 
 [ext_resource type="Script" uid="uid://cyml5y8elp6e" path="res://Scripts/enemy_scripts/Enemy_movement.gd" id="1_hrxw6"]
-[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://Sprites/icon.svg" id="2_jpxen"]
+[ext_resource type="Texture2D" uid="uid://defj60ps1sg7" path="res://sprites/icon.svg" id="2_jpxen"]
 [ext_resource type="Script" uid="uid://b1hkm833rs4au" path="res://Scripts/enemy_scripts/enemy_attack.gd" id="3_4erml"]
 [ext_resource type="Script" uid="uid://cwgppclck3kvt" path="res://Scripts/enemy_scripts/enemy_health.gd" id="3_jpxen"]
-[ext_resource type="Texture2D" uid="uid://crf0u8we3ef17" path="res://Sprites/sludge sprite sheet.png" id="3_ojtsa"]
+[ext_resource type="Texture2D" uid="uid://crf0u8we3ef17" path="res://sprites/sludge sprite sheet.png" id="3_ojtsa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vkesy"]
 atlas = ExtResource("3_ojtsa")
