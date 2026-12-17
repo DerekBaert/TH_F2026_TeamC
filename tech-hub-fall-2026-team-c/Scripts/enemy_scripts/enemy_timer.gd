@@ -6,6 +6,10 @@ var enemies_spawned = 0
 func _ready() -> void:
 	wait_time = spawn_rate
 
+func _process(delta: float) -> void:
+	if(enemies_spawned >= enemies_to_spawn):
+		pass
+
 
 
 func _on_timeout() -> void:

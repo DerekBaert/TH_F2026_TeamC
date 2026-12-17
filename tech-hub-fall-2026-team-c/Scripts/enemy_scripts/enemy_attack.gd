@@ -29,4 +29,5 @@ func _on_body_entered(body: CharacterBody2D) -> void:
 func _on_body_exited(body: CharacterBody2D) -> void:
 	if(body.name == "Player"):
 		in_area = false
+		time = 0
 		$"..".do_walk()
