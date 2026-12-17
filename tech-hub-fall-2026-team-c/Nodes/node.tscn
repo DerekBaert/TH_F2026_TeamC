@@ -14,11 +14,25 @@
 [ext_resource type="PackedScene" uid="uid://b2xeg5sdx4fbb" path="res://Nodes/enemy.tscn" id="10_wn11k"]
 [ext_resource type="Script" uid="uid://dqir6dihkya17" path="res://Scripts/enemy_scripts/enemy_timer.gd" id="10_xivsx"]
 [ext_resource type="AudioStream" uid="uid://cepyb2uitq5x6" path="res://Music/Gameplay.mp3" id="12_wn11k"]
+<<<<<<< HEAD
+[ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://sprites/pixilart-drawing (9).png" id="13_lq46y"]
+[ext_resource type="Texture2D" uid="uid://pvxtg22eits1" path="res://sprites/pixil-frame-0 (11).png" id="14_f6a62"]
+[ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://sprites/pixil-frame-0 (2).png" id="15_07sab"]
+[ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://sprites/pixil-frame-0 (4).png" id="16_wwli2"]
+[ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://sprites/pixil-frame-0 (5).png" id="17_v80a0"]
+[ext_resource type="Texture2D" uid="uid://cyfq4af0lbks1" path="res://sprites/pixil-frame-0 (7).png" id="20_ij7f3"]
+[ext_resource type="Texture2D" uid="uid://c22iywv54o8iu" path="res://sprites/pixil-frame-0 (8).png" id="21_m4iyi"]
+[ext_resource type="Texture2D" uid="uid://hq2to1h58dvd" path="res://sprites/pixil-frame-0 (9).png" id="22_08i11"]
+[ext_resource type="Texture2D" uid="uid://dvfxkv1jfuml3" path="res://sprites/pixil-frame-0 (10).png" id="23_enlsi"]
+[ext_resource type="Texture2D" uid="uid://bf57bn6ad621a" path="res://sprites/pixilart-drawing (7).png" id="24_j2gpf"]
+[ext_resource type="Texture2D" uid="uid://d1engyrdaxrt8" path="res://sprites/pixilart-drawing (8).png" id="25_pho16"]
+=======
 [ext_resource type="Texture2D" uid="uid://1rtq7feykbt" path="res://Sprites/pixilart-drawing (9).png" id="13_lq46y"]
 [ext_resource type="Texture2D" uid="uid://pvxtg22eits1" path="res://Sprites/pixil-frame-0 (11).png" id="14_f6a62"]
 [ext_resource type="Texture2D" uid="uid://chksrmfo28fe7" path="res://Sprites/pixil-frame-0 (2).png" id="15_07sab"]
 [ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://Sprites/pixil-frame-0 (4).png" id="16_wwli2"]
 [ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://Sprites/pixil-frame-0 (5).png" id="17_v80a0"]
+>>>>>>> 071149d907c96565dc8163d9c9c042e703d5aec5
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_uiqpj"]
 radius = 15.598484
@@ -154,6 +168,42 @@ size = Vector2(461.99902, 3108)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_np0f6"]
 size = Vector2(407.502, 3008)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m4iyi"]
+size = Vector2(48.419006, 132.39645)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_poxrp"]
+size = Vector2(43.695343, 116.14961)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rcon0"]
+size = Vector2(49.24758, 128.46259)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_50yka"]
+size = Vector2(46.98712, 135.80246)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yoysk"]
+size = Vector2(49.861504, 118.24817)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fb8p8"]
+size = Vector2(50.44181, 125.57177)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q3ckw"]
+size = Vector2(97.5, 236)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7tf3x"]
+size = Vector2(88, 227)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21bru"]
+size = Vector2(101, 218)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5g2er"]
+size = Vector2(83, 215)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aaelt"]
+size = Vector2(77, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vp56j"]
+size = Vector2(83, 230)
 
 [node name="Node" type="Node" unique_id=1539186432]
 script = ExtResource("1_qbx8x")
@@ -353,35 +403,75 @@ position = Vector2(499.8028, -9.124878)
 scale = Vector2(0.73846173, 0.7889181)
 texture = ExtResource("14_f6a62")
 
-[node name="PixilFrame0(2)" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1320582221]
-z_index = 67
+[node name="CharacterBody2D" type="CharacterBody2D" parent="PixilFrame0(11)" unique_id=536938277]
 position = Vector2(492.01187, 177.66055)
-scale = Vector2(0.5988166, 1.1890941)
+scale = Vector2(0.5988166, 1.189094)
+
+[node name="PixilFrame0(2)" type="Sprite2D" parent="PixilFrame0(11)/CharacterBody2D" unique_id=1320582221]
+z_index = 67
+scale = Vector2(1, 0.9999999)
 texture = ExtResource("15_07sab")
 
-[node name="PixilFrame0(2)2" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1178910405]
-z_index = 67
-position = Vector2(437.96848, -489.8856)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PixilFrame0(11)/CharacterBody2D" unique_id=1904291640]
+position = Vector2(-12.187073, -11.464539)
+scale = Vector2(1, 0.9999999)
+shape = SubResource("RectangleShape2D_m4iyi")
+
+[node name="CharacterBody2D5" type="CharacterBody2D" parent="PixilFrame0(11)" unique_id=1033265976]
+position = Vector2(437.96848, -489.88553)
 scale = Vector2(0.6319527, 1.2700087)
+
+[node name="PixilFrame0(2)2" type="Sprite2D" parent="PixilFrame0(11)/CharacterBody2D5" unique_id=1178910405]
+z_index = 67
+position = Vector2(0, -4.196167e-05)
 texture = ExtResource("15_07sab")
 
-[node name="PixilFrame0(2)3" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1768193944]
-z_index = 67
-position = Vector2(-22.287971, -598.94464)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PixilFrame0(11)/CharacterBody2D5" unique_id=1521973669]
+position = Vector2(-8.270935, -7.714758)
+shape = SubResource("RectangleShape2D_poxrp")
+
+[node name="CharacterBody2D6" type="CharacterBody2D" parent="PixilFrame0(11)" unique_id=1911802012]
+position = Vector2(-22.28797, -598.9446)
 scale = Vector2(0.57672584, 1.2700089)
+
+[node name="PixilFrame0(2)3" type="Sprite2D" parent="PixilFrame0(11)/CharacterBody2D6" unique_id=1768193944]
+z_index = 67
+position = Vector2(0, -4.5776367e-05)
+scale = Vector2(1.0000001, 1)
 texture = ExtResource("15_07sab")
 
-[node name="PixilFrame0(2)4" type="Sprite2D" parent="PixilFrame0(11)" unique_id=617814481]
-z_index = 67
-position = Vector2(254.5365, -396.6578)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PixilFrame0(11)/CharacterBody2D6" unique_id=444845837]
+position = Vector2(-6.8399467, -8.137077)
+scale = Vector2(1.0000007, 1)
+shape = SubResource("RectangleShape2D_rcon0")
+
+[node name="CharacterBody2D4" type="CharacterBody2D" parent="PixilFrame0(11)" unique_id=420899048]
+position = Vector2(254.5365, -396.65778)
 scale = Vector2(0.5499014, 1.1398416)
+
+[node name="PixilFrame0(2)4" type="Sprite2D" parent="PixilFrame0(11)/CharacterBody2D4" unique_id=617814481]
+z_index = 67
+position = Vector2(0, -2.2888184e-05)
 texture = ExtResource("15_07sab")
 
-[node name="PixilFrame0(2)5" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1084274520]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PixilFrame0(11)/CharacterBody2D4" unique_id=1641573259]
+position = Vector2(-7.1736145, -10.416714)
+shape = SubResource("RectangleShape2D_50yka")
+
+[node name="CharacterBody2D3" type="CharacterBody2D" parent="PixilFrame0(11)" unique_id=816746684]
+position = Vector2(6.3116345, 230.8707)
+scale = Vector2(0.56962526, 1.204925)
+
+[node name="PixilFrame0(2)5" type="Sprite2D" parent="PixilFrame0(11)/CharacterBody2D3" unique_id=1084274520]
 z_index = 67
-position = Vector2(6.311634, 230.87068)
-scale = Vector2(0.56962526, 1.2049251)
+position = Vector2(1.0387865, -4.379563)
+scale = Vector2(1, 1.0000001)
 texture = ExtResource("15_07sab")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PixilFrame0(11)/CharacterBody2D3" unique_id=1880433394]
+position = Vector2(-8.310244, -8.029236)
+scale = Vector2(1, 1.0000001)
+shape = SubResource("RectangleShape2D_yoysk")
 
 [node name="PixilFrame0(4)" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1138164508]
 z_index = -67
@@ -425,17 +515,88 @@ position = Vector2(342.2091, -539.57776)
 scale = Vector2(0.19723867, 0.43975368)
 texture = ExtResource("17_v80a0")
 
-[node name="PixilFrame0(2)6" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1410806321]
+[node name="CharacterBody2D2" type="CharacterBody2D" parent="PixilFrame0(11)" unique_id=1243096128]
+position = Vector2(284.61545, 145.5585)
+scale = Vector2(0.53570026, 1.092348)
+
+[node name="PixilFrame0(2)6" type="Sprite2D" parent="PixilFrame0(11)/CharacterBody2D2" unique_id=1410806321]
 z_index = 67
-position = Vector2(284.61542, 145.5585)
-scale = Vector2(0.53570026, 1.0923481)
+position = Vector2(-6.1035156e-05, 0)
+scale = Vector2(0.99999994, 1)
 texture = ExtResource("15_07sab")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PixilFrame0(11)/CharacterBody2D2" unique_id=498774208]
+position = Vector2(-9.388916, -14.508911)
+scale = Vector2(0.9999993, 0.99999934)
+shape = SubResource("RectangleShape2D_fb8p8")
 
 [node name="PixilFrame0(4)5" type="Sprite2D" parent="PixilFrame0(11)" unique_id=1191197765]
 z_index = -67
 position = Vector2(116.17358, -606.8601)
 scale = Vector2(0.19723867, 0.43975368)
 texture = ExtResource("16_wwli2")
+
+[node name="CharacterBody2D5" type="CharacterBody2D" parent="." unique_id=2048106986]
+position = Vector2(471, 1603)
+
+[node name="PixilFrame0(7)" type="Sprite2D" parent="CharacterBody2D5" unique_id=911874033]
+position = Vector2(0, -52)
+texture = ExtResource("20_ij7f3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D5" unique_id=724079257]
+position = Vector2(-3.75, -76)
+shape = SubResource("RectangleShape2D_q3ckw")
+
+[node name="CharacterBody2D6" type="CharacterBody2D" parent="." unique_id=1563536961]
+position = Vector2(2172, 1181)
+
+[node name="PixilFrame0(8)" type="Sprite2D" parent="CharacterBody2D6" unique_id=519417882]
+texture = ExtResource("21_m4iyi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D6" unique_id=902327361]
+position = Vector2(-6, -22.5)
+shape = SubResource("RectangleShape2D_7tf3x")
+
+[node name="CharacterBody2D7" type="CharacterBody2D" parent="." unique_id=1777125953]
+position = Vector2(1938, 369)
+
+[node name="PixilFrame0(9)" type="Sprite2D" parent="CharacterBody2D7" unique_id=831328053]
+position = Vector2(15, 0)
+texture = ExtResource("22_08i11")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D7" unique_id=1127745999]
+position = Vector2(22.5, -18)
+shape = SubResource("RectangleShape2D_21bru")
+
+[node name="CharacterBody2D8" type="CharacterBody2D" parent="." unique_id=752663259]
+position = Vector2(943, -357)
+
+[node name="PixilFrame0(10)" type="Sprite2D" parent="CharacterBody2D8" unique_id=1209320505]
+texture = ExtResource("23_enlsi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D8" unique_id=1496353478]
+position = Vector2(0.5, -22.5)
+shape = SubResource("RectangleShape2D_5g2er")
+
+[node name="CharacterBody2D9" type="CharacterBody2D" parent="." unique_id=1226967912]
+position = Vector2(122, 629)
+
+[node name="PixilartDrawing(7)" type="Sprite2D" parent="CharacterBody2D9" unique_id=1706368901]
+texture = ExtResource("24_j2gpf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D9" unique_id=1332614077]
+position = Vector2(0.5, -16)
+shape = SubResource("RectangleShape2D_aaelt")
+
+[node name="CharacterBody2D10" type="CharacterBody2D" parent="." unique_id=643032430]
+position = Vector2(2648, -266)
+
+[node name="PixilartDrawing(8)" type="Sprite2D" parent="CharacterBody2D10" unique_id=1445608374]
+texture = ExtResource("25_pho16")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D10" unique_id=497379578]
+position = Vector2(-10.5, -23)
+shape = SubResource("RectangleShape2D_vp56j")
 
 [connection signal="body_entered" from="Projectile/Area2D" to="Projectile/Area2D" method="_on_body_entered"]
 [connection signal="hit" from="Projectile/Area2D" to="Projectile" method="hit"]

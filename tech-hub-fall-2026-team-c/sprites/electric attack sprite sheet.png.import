@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqn5p8s22vnqj"
-path="res://.godot/imported/electric attack sprite sheet.png-63f08c72040d12fdf2734c5efe9a177d.ctex"
+path="res://.godot/imported/electric attack sprite sheet.png-e112a8a9681f517584363715968fa746.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Sprites/electric attack sprite sheet.png"
-dest_files=["res://.godot/imported/electric attack sprite sheet.png-63f08c72040d12fdf2734c5efe9a177d.ctex"]
+source_file="res://sprites/electric attack sprite sheet.png"
+dest_files=["res://.godot/imported/electric attack sprite sheet.png-e112a8a9681f517584363715968fa746.ctex"]
 
 [params]
 
