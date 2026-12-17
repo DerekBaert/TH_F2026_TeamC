@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cfxfk4b58mtw7" path="res://Scripts/oliver_player_movement.gd" id="1_qlfej"]
 [ext_resource type="PackedScene" uid="uid://bpveclcvnrf6l" path="res://Nodes/health.tscn" id="2_pie2b"]
-[ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://sprites/dally front moving sprite sheet.png" id="3_sfp35"]
-[ext_resource type="Texture2D" uid="uid://bpl8jbx3rxs77" path="res://sprites/dally left moving sprite sheet.png" id="4_0bouj"]
-[ext_resource type="Texture2D" uid="uid://bmcgmug6ukqkh" path="res://sprites/dally right moving sprite sheet.png" id="5_2hphp"]
-[ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://sprites/dally behind moving sprite sheet.png" id="6_e3gfx"]
+[ext_resource type="Texture2D" uid="uid://6bpyfketqrd" path="res://Sprites/dally front moving sprite sheet.png" id="3_sfp35"]
+[ext_resource type="Texture2D" uid="uid://bpl8jbx3rxs77" path="res://Sprites/dally left moving sprite sheet.png" id="4_0bouj"]
+[ext_resource type="Texture2D" uid="uid://bmcgmug6ukqkh" path="res://Sprites/dally right moving sprite sheet.png" id="5_2hphp"]
+[ext_resource type="Texture2D" uid="uid://1y1n1hcisvou" path="res://Sprites/dally behind moving sprite sheet.png" id="6_e3gfx"]
 [ext_resource type="Script" uid="uid://p2dhav5ukg04" path="res://Scripts/Dally_Sprites.gd" id="7_x5p36"]
 [ext_resource type="Script" uid="uid://cf48665x23yhn" path="res://Nodes/stamina.gd" id="8_0bouj"]
 [ext_resource type="AudioStream" uid="uid://0gpevulh24uf" path="res://Music/SFX/Footstep1.mp3" id="8_g5gn8"]
@@ -122,8 +122,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sh265"]
-radius = 344.99997
-height = 1059.9999
+radius = 190.0
+height = 829.99976
 
 [sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_hjyf3"]
 streams_count = 4
