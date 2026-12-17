@@ -7,6 +7,7 @@ var current_mouse_pos = Vector2.ZERO
 var offscreen
 var animation_played = false
 
+
 func _physics_process(_delta):
 	move_and_slide()
 	offscreen = (Vector2(-10000, -10000))
@@ -34,4 +35,4 @@ func fireball_animation():
 func hit():
 	fireball_animation()
 	animation_played = true
-	print ("Hit")
+	NodeRefs.enemy_take_damage.emit(5)
