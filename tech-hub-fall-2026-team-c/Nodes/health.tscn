@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://bpveclcvnrf6l"]
 
 [ext_resource type="Script" uid="uid://ttjfir3obh3q" path="res://Scripts/Health.gd" id="1_am2ym"]
+[ext_resource type="AudioStream" uid="uid://dms5ifoqi6gfc" path="res://Music/SFX/Death1_Edit1.mp3" id="2_0ymfx"]
 
 [node name="Health" type="Node2D" unique_id=1646302006]
 scale = Vector2(0.99999994, 0.99999994)
 script = ExtResource("1_am2ym")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1979468372]
+stream = ExtResource("2_0ymfx")
+volume_db = 24.0
