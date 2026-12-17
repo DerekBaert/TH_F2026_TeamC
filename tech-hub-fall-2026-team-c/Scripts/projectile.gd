@@ -32,4 +32,6 @@ func fireball_animation():
 	animation_played = false
 
 func hit():
+	fireball_animation()
+	animation_played = true
 	print ("Hit")
