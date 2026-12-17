@@ -9,7 +9,7 @@ var animation_played = false
 
 func _physics_process(_delta):
 	move_and_slide()
-	offscreen = (Vector2(-1000, -1000) + $"../Player".position)
+	offscreen = (Vector2(-10000, -10000))
 	if Input.is_action_just_pressed("Projectile") and projectile_shot == false:
 		$AudioStreamPlayer2D.play()
 		position = $"../Player".position
@@ -19,7 +19,7 @@ func _physics_process(_delta):
 	if projectile_shot == false:
 		_animated_sprite.play("fire_throw")
 		position = offscreen
-	if (current_mouse_pos - position).length() < 10 and animation_played == false: # collision check for mouse
+	if (current_mouse_pos - position).length() < 10 and animation_played == false:
 		fireball_animation()
 		animation_played = true
 
@@ -30,3 +30,6 @@ func fireball_animation():
 	projectile_shot = false
 	position = offscreen
 	animation_played = false
+
+func hit():
+	print ("Hit")

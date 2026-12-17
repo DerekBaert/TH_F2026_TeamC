@@ -20,6 +20,9 @@
 [ext_resource type="Texture2D" uid="uid://cfatv7yc4juew" path="res://Sprites/pixil-frame-0 (4).png" id="16_wwli2"]
 [ext_resource type="Texture2D" uid="uid://dvhnwlgnvmah0" path="res://Sprites/pixil-frame-0 (5).png" id="17_v80a0"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_uiqpj"]
+radius = 15.598484
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_54lbs"]
 atlas = ExtResource("4_xivsx")
 region = Rect2(0, 0, 250, 250)
@@ -158,12 +161,19 @@ script = ExtResource("1_qbx8x")
 [node name="Player" parent="." unique_id=1525216172 instance=ExtResource("2_ks80x")]
 
 [node name="Projectile" type="CharacterBody2D" parent="." unique_id=1044669919]
-position = Vector2(-64.00001, -31.999996)
+position = Vector2(-1082, -1034.9999)
 scale = Vector2(5, 0.948)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("3_juma8")
 metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Projectile" unique_id=640459707]
+position = Vector2(2.3999786, -8.438965)
+rotation = -0.3120485
+scale = Vector2(0.8390273, 3.7209246)
+skew = 0.41548097
+shape = SubResource("CircleShape2D_uiqpj")
 
 [node name="Magic Sprites" type="AnimatedSprite2D" parent="Projectile" unique_id=538556385]
 z_index = 50
@@ -196,7 +206,7 @@ transform = Transform2D(1, 0, 0, 1, 500, 0)
 motion_mirroring = Vector2(750, 750)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=630823584]
-position = Vector2(-237, 234)
+position = Vector2(-234, 234)
 scale = Vector2(3, 3)
 texture = ExtResource("8_ks80x")
 
@@ -428,6 +438,7 @@ scale = Vector2(0.19723867, 0.43975368)
 texture = ExtResource("16_wwli2")
 
 [connection signal="body_entered" from="Projectile/Area2D" to="Projectile/Area2D" method="_on_body_entered"]
+[connection signal="hit" from="Projectile/Area2D" to="Projectile" method="hit"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_path/enemy_spawn_location" method="_on_enemy_timer_timeout"]
 [connection signal="timeout" from="enemy_timer" to="enemy_timer" method="_on_timeout"]
