@@ -3,7 +3,7 @@ extends CharacterBody2D
 @export var speed : int
 
 func _ready():
-	speed = 500
+	speed = 800
 	NodeRefs.player_ref = self
 
 func get_input():
